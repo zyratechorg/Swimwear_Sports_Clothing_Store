@@ -1,0 +1,360 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 384 512'%3E%3Cpath fill='%23000000' d='M0 256c0 17.7 14.3 32 32 32h143.7l-35.7 142.8c-3.5 14 3 28.5 16 35s28 1 35.8-9.7l160-200c9.4-11.8 10.4-28.2 2.5-41.1s-22-21-37-21H208.3l35.7-142.8c3.5-14-3-28.5-16-35s-28-1-35.8 9.7l-160 200C3.1 235.1 0 245.3 0 256z'/%3E%3C/svg%3E">
+  <meta name="description" content="Aero-Fit Premium Compression Top details. High-end athletic sportswear with dynamic fabric technologies.">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Local Styles -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/dark.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  
+  <!-- Theme Toggle Handler -->
+  <script src="assets/js/theme-toggle.js"></script>
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="bg-dark text-white text-center py-2 fs-7" style="font-size: 0.8rem; letter-spacing: 1px; font-family: var(--font-headings); font-weight:600;">
+    FREE SHIELD-GLOVE PACK ON ORDERS ABOVE $150
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg custom-navbar">
+    <div class="container">
+      <a class="navbar-brand brand-logo-global" href="index.html"><i class="fas fa-bolt-lightning brand-logo-icon"></i>VELOCITY<span>SPORTS</span></a>
+      
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="homeDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Home</a>
+            <ul class="dropdown-menu border-0 shadow-sm" aria-labelledby="homeDropdown">
+              <li><a class="dropdown-menu-item dropdown-item" href="index.html">Swimwear Focus (Home 1)</a></li>
+              <li><a class="dropdown-menu-item dropdown-item" href="home-2.html">Activewear Focus (Home 2)</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="brands.html">Brands</a></li>
+          <li class="nav-item"><a class="nav-link" href="team-order.html">Team Wear</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        
+        <div class="d-flex align-items-center gap-3">
+          <button class="nav-icon-btn theme-toggle-btn" aria-label="Toggle theme">
+            <i class="fas fa-moon"></i>
+          </button>
+          
+          <a href="wishlist.html" class="nav-icon-btn" aria-label="Wishlist">
+            <i class="far fa-heart"></i>
+            <span class="nav-badge wishlist-count-badge">0</span>
+          </a>
+          
+          <a href="cart.html" class="nav-icon-btn" aria-label="Shopping Cart">
+            <i class="fas fa-shopping-bag"></i>
+            <span class="nav-badge cart-count-badge">0</span>
+          </a>
+          
+          <a href="login.html" class="btn btn-sport btn-sport-primary py-2 px-3 text-sm">Login</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Product Details Section -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="row g-5">
+        
+        <!-- Left: Image Gallery -->
+        <div class="col-lg-6">
+          <div class="sticky-top" style="top: 100px;">
+            <div class="border rounded overflow-hidden mb-3" style="background-color: #F8FAFC;">
+              <img id="main-product-img" src="assets/images/activewear/active2.jpg" alt="Aero-Fit Compression Top" class="img-fluid w-100" style="object-fit: cover; aspect-ratio: 4/5;">
+            </div>
+            
+            <!-- Gallery Thumbnails -->
+            <div class="row g-2">
+              <div class="col-3">
+                <div class="border rounded overflow-hidden cursor-pointer" onclick="document.getElementById('main-product-img').src=this.querySelector('img').src">
+                  <img src="assets/images/activewear/active2.jpg" alt="Thumbnail 1" class="img-fluid w-100" style="aspect-ratio:1;">
+                </div>
+              </div>
+              <div class="col-3">
+                <div class="border rounded overflow-hidden cursor-pointer" onclick="document.getElementById('main-product-img').src=this.querySelector('img').src">
+                  <img src="assets/images/activewear/active1.jpg" alt="Thumbnail 2" class="img-fluid w-100" style="aspect-ratio:1;">
+                </div>
+              </div>
+              <div class="col-3">
+                <div class="border rounded overflow-hidden cursor-pointer" onclick="document.getElementById('main-product-img').src=this.querySelector('img').src">
+                  <img src="assets/images/activewear/active4.jpg" alt="Thumbnail 3" class="img-fluid w-100" style="aspect-ratio:1;">
+                </div>
+              </div>
+              <div class="col-3">
+                <div class="border rounded overflow-hidden cursor-pointer" onclick="document.getElementById('main-product-img').src=this.querySelector('img').src">
+                  <img src="assets/images/activewear/active3.jpg" alt="Thumbnail 4" class="img-fluid w-100" style="aspect-ratio:1;">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Information & Customization -->
+        <div class="col-lg-6">
+          <span class="text-secondary text-uppercase fw-bold" style="font-size:0.8rem; letter-spacing:1.5px;">Activewear & Gym</span>
+          <h1 class="display-5 text-uppercase fw-bold mt-1 mb-2">Aero-Fit Premium Compression Top</h1>
+          
+          <div class="d-flex align-items-center gap-3 mb-4">
+            <div class="text-warning" style="font-size: 0.9rem;">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <span class="text-secondary" style="font-size: 0.9rem;">(145 customer reviews)</span>
+          </div>
+
+          <div class="mb-4">
+            <span class="h2 price text-primary">$64.99</span>
+          </div>
+
+          <p class="mb-4">Engineered to optimize upper body recovery and muscular stability, our Aero-Fit Top features a tight, body-conforming compression fit, combined with flatlock seams and moisture-wicking technology.</p>
+
+          <!-- Color selection -->
+          <div class="mb-4">
+            <h6 class="text-uppercase font-headings mb-3" style="font-size: 0.85rem; letter-spacing: 1px;">Select Color</h6>
+            <div class="d-flex gap-2">
+              <span class="color-checkbox active" style="background-color: #0F172A;" onclick="document.querySelectorAll('.color-checkbox').forEach(c=>c.classList.remove('active')); this.classList.add('active');" aria-label="Performance Navy"></span>
+              <span class="color-checkbox" style="background-color: #2563EB;" onclick="document.querySelectorAll('.color-checkbox').forEach(c=>c.classList.remove('active')); this.classList.add('active');" aria-label="Ocean Blue"></span>
+              <span class="color-checkbox" style="background-color: #E2E8F0;" onclick="document.querySelectorAll('.color-checkbox').forEach(c=>c.classList.remove('active')); this.classList.add('active');" aria-label="Light Grey"></span>
+            </div>
+          </div>
+
+          <!-- Size selector & Size guide modal trigger -->
+          <div class="mb-4">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <h6 class="text-uppercase font-headings m-0" style="font-size: 0.85rem; letter-spacing: 1px;">Select Size</h6>
+              <button class="btn btn-link text-decoration-underline p-0 text-sm font-headings" style="font-weight:600;" data-bs-toggle="modal" data-bs-target="#sizeGuideModal">Interactive Size Guide</button>
+            </div>
+            
+            <div class="d-flex gap-2">
+              <input type="radio" class="btn-check" name="size-select" id="detail-XS">
+              <label class="btn btn-outline-secondary px-3" for="detail-XS">XS</label>
+              
+              <input type="radio" class="btn-check" name="size-select" id="detail-S">
+              <label class="btn btn-outline-secondary px-3" for="detail-S">S</label>
+              
+              <input type="radio" class="btn-check" name="size-select" id="detail-M" checked>
+              <label class="btn btn-outline-secondary px-3" for="detail-M">M</label>
+              
+              <input type="radio" class="btn-check" name="size-select" id="detail-L">
+              <label class="btn btn-outline-secondary px-3" for="detail-L">L</label>
+              
+              <input type="radio" class="btn-check" name="size-select" id="detail-XL">
+              <label class="btn btn-outline-secondary px-3" for="detail-XL">XL</label>
+            </div>
+          </div>
+
+          <!-- Quantity selection and cart action -->
+          <div class="d-flex gap-3 mb-5 align-items-center">
+            <div class="quantity-control" style="height: 48px;">
+              <button class="qty-btn qty-minus px-3" aria-label="Decrease quantity"><i class="fas fa-minus"></i></button>
+              <input type="text" value="1" class="qty-input" style="width: 50px;" readonly>
+              <button class="qty-btn qty-plus px-3" aria-label="Increase quantity"><i class="fas fa-plus"></i></button>
+            </div>
+            
+            <button class="btn btn-sport btn-sport-primary py-3 px-5 flex-grow-1 add-to-cart-btn" data-product-id="102" data-product-name="Aero-Fit Compression Top" data-product-price="64.99" data-product-image="assets/images/activewear/active2.jpg">
+              Add to Cart
+            </button>
+          </div>
+
+          <!-- Specifications Tabs -->
+          <div class="border-top pt-4">
+            <ul class="nav nav-tabs border-0 gap-3" id="specsTab" role="tablist">
+              <li class="nav-item" role="presentation">
+                <button class="nav-link active border-0 px-0" id="tech-tab" data-bs-toggle="tab" data-bs-target="#tech" type="button" role="tab" aria-controls="tech" aria-selected="true">Fabric & Tech</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="nav-link border-0 px-0" id="spec-tab" data-bs-toggle="tab" data-bs-target="#spec" type="button" role="tab" aria-controls="spec" aria-selected="false">Specifications</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="nav-link border-0 px-0" id="return-tab" data-bs-toggle="tab" data-bs-target="#return" type="button" role="tab" aria-controls="return" aria-selected="false">Delivery & Returns</button>
+              </li>
+            </ul>
+            
+            <div class="tab-content pt-3" id="specsTabContent">
+              <div class="tab-pane fade show active" id="tech" role="tabpanel" aria-labelledby="tech-tab">
+                <p class="text-sm">Made with 85% AeroVent recycled polyester and 15% elastane. Features sweat-wicking dry fabrics that actively draw sweat away, offering flatlock seams to prevent friction chafing.</p>
+              </div>
+              <div class="tab-pane fade" id="spec" role="tabpanel" aria-labelledby="spec-tab">
+                <ul class="text-sm ps-3">
+                  <li>Style Code: VEL-COMP-102</li>
+                  <li>Recommended Sports: Running, Gym, Swim Warmup</li>
+                  <li>Chlorine Resistant: Yes</li>
+                  <li>UV Protection: UPF 50+ rating</li>
+                </ul>
+              </div>
+              <div class="tab-pane fade" id="return" role="tabpanel" aria-labelledby="return-tab">
+                <p class="text-sm">Enjoy free standard shipping on orders over $150. Easy returns are available within 30 days of receipt. Custom team wear forms are excluded from standard returns.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recently Viewed Section (Loads dynamically from LocalStorage) -->
+  <section class="section-padding bg-light" style="background-color: rgba(15,23,42,0.01) !important;">
+    <div class="container">
+      <h3 class="display-6 text-uppercase mb-4">Recently Viewed</h3>
+      <div class="row g-4 equal-height-row" id="recently-viewed-container">
+        <!-- Rendered dynamically by JavaScript -->
+        <p class="text-muted">No recently viewed items.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Size Guide Modal -->
+  <div class="modal fade" id="sizeGuideModal" tabindex="-1" aria-labelledby="sizeGuideModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content" style="background-color: var(--surface); color: var(--text-primary); border: 1px solid var(--border-color);">
+        <div class="modal-header border-bottom">
+          <h5 class="modal-title text-uppercase font-headings" id="sizeGuideModalLabel">Interactive Measurement Guide</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" style="filter: invert(0.5);"></button>
+        </div>
+        
+        <div class="modal-body">
+          <p>Choose the correct fit using our dimensions table. Click the conversion toggle below to switch units immediately.</p>
+          
+          <div class="text-end mb-3">
+            <button class="btn btn-sport btn-sport-primary py-2 px-3 text-sm" id="toggle-unit-btn">Switch to Inches</button>
+          </div>
+          
+          <div class="table-responsive">
+            <table class="table table-bordered size-chart-table align-middle text-center">
+              <thead>
+                <tr>
+                  <th>Size</th>
+                  <th>Chest</th>
+                  <th>Waist</th>
+                  <th>Apparel Length</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>XS</td>
+                  <td><span class="measurement-val" data-cm="88">88 cm</span></td>
+                  <td><span class="measurement-val" data-cm="74">74 cm</span></td>
+                  <td><span class="measurement-val" data-cm="66">66 cm</span></td>
+                </tr>
+                <tr>
+                  <td>S</td>
+                  <td><span class="measurement-val" data-cm="94">94 cm</span></td>
+                  <td><span class="measurement-val" data-cm="80">80 cm</span></td>
+                  <td><span class="measurement-val" data-cm="68">68 cm</span></td>
+                </tr>
+                <tr>
+                  <td>M</td>
+                  <td><span class="measurement-val" data-cm="100">100 cm</span></td>
+                  <td><span class="measurement-val" data-cm="86">86 cm</span></td>
+                  <td><span class="measurement-val" data-cm="70">70 cm</span></td>
+                </tr>
+                <tr>
+                  <td>L</td>
+                  <td><span class="measurement-val" data-cm="106">106 cm</span></td>
+                  <td><span class="measurement-val" data-cm="92">92 cm</span></td>
+                  <td><span class="measurement-val" data-cm="72">72 cm</span></td>
+                </tr>
+                <tr>
+                  <td>XL</td>
+                  <td><span class="measurement-val" data-cm="112">112 cm</span></td>
+                  <td><span class="measurement-val" data-cm="98">98 cm</span></td>
+                  <td><span class="measurement-val" data-cm="74">74 cm</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="custom-footer">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4 col-md-6">
+          <a class="brand-logo-global mb-4" href="index.html"><i class="fas fa-bolt-lightning brand-logo-icon"></i>VELOCITY<span>SPORTS</span></a>
+          <p class="mb-4">Velocity Sports is a leading developer of premium, high-performance activewear, athletic sportswear, and swimwear templates designed for fitness lovers, athletic clubs, and professional sports teams worldwide.</p>
+          <div class="footer-social-links">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        
+        <div class="col-lg-2 col-md-3 col-6">
+          <h5 class="text-white text-uppercase">Shop</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="shop.html">Swimwear</a></li>
+            <li class="mb-2"><a href="shop.html">Activewear</a></li>
+            <li class="mb-2"><a href="shop.html">Compression Wear</a></li>
+            <li class="mb-2"><a href="shop.html">Accessories</a></li>
+            <li class="mb-2"><a href="team-order.html">Custom Team Wear</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-lg-2 col-md-3 col-6">
+          <h5 class="text-white text-uppercase">Support</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="contact.html">Store Hours</a></li>
+            <li class="mb-2"><a href="contact.html">Contact Us</a></li>
+            <li class="mb-2"><a href="contact.html">Returns & Exchange</a></li>
+            <li class="mb-2"><a href="team-order.html">Bulk Order Quote</a></li>
+            <li class="mb-2"><a href="checkout.html">Secure Payment</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-lg-4 col-md-6">
+          <h5 class="text-white text-uppercase">Newsletter</h5>
+          <p>Join the team! Subscribe to receive notifications on new activewear technology, seasonal sales, and member rewards.</p>
+          <form class="newsletter-wrapper mt-3">
+            <input type="email" placeholder="Your Email Address" class="newsletter-input" required>
+            <button type="submit" class="newsletter-btn" aria-label="Subscribe"><i class="fas fa-paper-plane"></i></button>
+          </form>
+        </div>
+      </div>
+      
+      <div class="row footer-bottom text-center">
+        <div class="col-md-6 text-md-start mb-3 mb-md-0">
+          <p class="m-0">&copy; 2026 Velocity Sports. All Rights Reserved.</p>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <span class="text-white-50 text-sm me-3"><i class="fab fa-cc-visa fa-lg me-1"></i> <i class="fab fa-cc-mastercard fa-lg me-1"></i> <i class="fab fa-cc-paypal fa-lg me-1"></i> <i class="fab fa-cc-apple-pay fa-lg"></i></span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS (Layout/Grid and Tabs) -->
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"></script>
+
+  <!-- Custom Scripts -->
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/animations.js"></script>
+
+</body>
+</html>

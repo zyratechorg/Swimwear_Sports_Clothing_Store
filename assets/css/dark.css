@@ -1,0 +1,215 @@
+[data-bs-theme="dark"],
+.dark-mode {
+  --primary: #CBD5E1;
+  --secondary: #38BDF8;
+  --accent: #06B6D4;
+  --highlight: #FB923C;
+  --background: #020617;
+  --surface: #0F172A;
+  --text-primary: #F8FAFC;
+  --text-secondary: #CBD5E1;
+  --border-color: #1E293B;
+  
+  /* Glassmorphism Dark */
+  --glass-bg: rgba(255, 255, 255, 0.06);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --glass-blur: 10px;
+  --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+}
+
+/* Custom Overrides for Dark Mode */
+[data-bs-theme="dark"] body,
+.dark-mode body {
+  background-color: var(--background);
+  color: var(--text-primary);
+}
+
+[data-bs-theme="dark"] h1,
+[data-bs-theme="dark"] h2,
+[data-bs-theme="dark"] h3,
+[data-bs-theme="dark"] h4,
+[data-bs-theme="dark"] h5,
+[data-bs-theme="dark"] h6,
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode h4,
+.dark-mode h5,
+.dark-mode h6 {
+  color: var(--text-primary);
+}
+
+[data-bs-theme="dark"] .custom-navbar,
+.dark-mode .custom-navbar {
+  background-color: var(--surface);
+  border-bottom: 1px solid var(--border-color);
+}
+
+[data-bs-theme="dark"] .btn-sport-secondary,
+.dark-mode .btn-sport-secondary {
+  color: var(--text-primary);
+  border-color: var(--text-primary);
+}
+
+[data-bs-theme="dark"] .btn-sport-secondary:hover,
+.dark-mode .btn-sport-secondary:hover {
+  background-color: var(--text-primary);
+  color: var(--background);
+}
+
+[data-bs-theme="dark"] .product-card,
+.dark-mode .product-card {
+  background: var(--surface);
+  border-color: var(--border-color);
+}
+
+[data-bs-theme="dark"] .product-card:hover,
+.dark-mode .product-card:hover {
+  border-color: var(--secondary);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+}
+
+[data-bs-theme="dark"] .product-card-title a,
+.dark-mode .product-card-title a {
+  color: var(--text-primary);
+}
+
+[data-bs-theme="dark"] .product-card-title a:hover,
+.dark-mode .product-card-title a:hover {
+  color: var(--secondary);
+}
+
+[data-bs-theme="dark"] .product-card-price,
+.dark-mode .product-card-price {
+  color: var(--secondary);
+}
+
+[data-bs-theme="dark"] .product-card-price del,
+.dark-mode .product-card-price del {
+  color: var(--text-secondary);
+}
+
+[data-bs-theme="dark"] .product-action-btn,
+.dark-mode .product-action-btn {
+  background: var(--background);
+  color: var(--text-primary);
+}
+
+[data-bs-theme="dark"] .product-action-btn:hover,
+.dark-mode .product-action-btn:hover {
+  background: var(--secondary);
+  color: var(--surface);
+}
+
+[data-bs-theme="dark"] .filter-widget,
+.dark-mode .filter-widget {
+  background: var(--surface);
+  border-color: var(--border-color);
+}
+
+[data-bs-theme="dark"] .brand-item,
+.dark-mode .brand-item {
+  background: var(--surface);
+  border-color: var(--border-color);
+}
+
+[data-bs-theme="dark"] .brand-item img,
+.dark-mode .brand-item img {
+  filter: grayscale(1) invert(0.8);
+}
+
+[data-bs-theme="dark"] .brand-item:hover img,
+.dark-mode .brand-item:hover img {
+  filter: grayscale(0) invert(0);
+}
+
+[data-bs-theme="dark"] .cart-table th,
+.dark-mode .cart-table th {
+  color: var(--text-secondary);
+}
+
+[data-bs-theme="dark"] .quantity-control,
+.dark-mode .quantity-control {
+  border-color: var(--border-color);
+}
+
+[data-bs-theme="dark"] .quantity-control button,
+.dark-mode .quantity-control button {
+  color: var(--text-primary);
+}
+
+[data-bs-theme="dark"] .quantity-control input,
+.dark-mode .quantity-control input {
+  color: var(--text-primary);
+  background: transparent;
+  border-color: var(--border-color);
+}
+
+[data-bs-theme="dark"] .custom-checkbox-wrapper .checkmark,
+.dark-mode .custom-checkbox-wrapper .checkmark {
+  background-color: #1E293B;
+}
+
+[data-bs-theme="dark"] .custom-checkbox-wrapper:hover input ~ .checkmark,
+.dark-mode .custom-checkbox-wrapper:hover input ~ .checkmark {
+  background-color: #334155;
+}
+
+[data-bs-theme="dark"] .checkout-stepper::before,
+.dark-mode .checkout-stepper::before {
+  background-color: var(--border-color);
+}
+
+[data-bs-theme="dark"] .step-item,
+.dark-mode .step-item {
+  background-color: var(--background);
+}
+
+[data-bs-theme="dark"] .step-circle,
+.dark-mode .step-circle {
+  background-color: #1E293B;
+  color: var(--text-secondary);
+}
+
+[data-bs-theme="dark"] .accordion-item,
+.dark-mode .accordion-item {
+  background: var(--surface);
+  border-color: var(--border-color);
+}
+
+[data-bs-theme="dark"] .accordion-button,
+.dark-mode .accordion-button {
+  background: var(--surface);
+  color: var(--text-primary);
+}
+
+[data-bs-theme="dark"] .accordion-button:not(.collapsed),
+.dark-mode .accordion-button:not(.collapsed) {
+  background: var(--surface);
+  color: var(--secondary);
+}
+
+[data-bs-theme="dark"] .form-control,
+[data-bs-theme="dark"] .form-select,
+.dark-mode .form-control,
+.dark-mode .form-select {
+  background-color: var(--surface);
+  border-color: var(--border-color);
+  color: var(--text-primary);
+}
+
+[data-bs-theme="dark"] .form-control:focus,
+[data-bs-theme="dark"] .form-select:focus,
+.dark-mode .form-control:focus,
+.dark-mode .form-select:focus {
+  background-color: var(--surface);
+  border-color: var(--secondary);
+  color: var(--text-primary);
+}
+
+/* Page headers */
+.page-header {
+  background: linear-gradient(135deg, var(--surface) 0%, var(--background) 100%);
+  border-bottom: 1px solid var(--border-color);
+  padding: 60px 0;
+}
