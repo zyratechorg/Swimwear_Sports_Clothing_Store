@@ -1,8 +1,15 @@
-// Immediately Invoked Theme Initializer to prevent screen flicker
+// Immediately Invoked Theme & RTL Initializer to prevent screen flicker
 (function () {
   const savedTheme = localStorage.getItem('theme') || 'light';
   document.documentElement.setAttribute('data-bs-theme', savedTheme);
   document.documentElement.classList.toggle('dark-mode', savedTheme === 'dark');
+  
+  const savedRTL = localStorage.getItem('rtl') === 'true';
+  if (savedRTL) {
+    document.documentElement.setAttribute('dir', 'rtl');
+  } else {
+    document.documentElement.setAttribute('dir', 'ltr');
+  }
 })();
 
 window.addEventListener('DOMContentLoaded', () => {

@@ -1,37 +1,50 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en" data-bs-theme="light">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
+
   <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 384 512'%3E%3Cpath fill='%23000000' d='M0 256c0 17.7 14.3 32 32 32h143.7l-35.7 142.8c-3.5 14 3 28.5 16 35s28 1 35.8-9.7l160-200c9.4-11.8 10.4-28.2 2.5-41.1s-22-21-37-21H208.3l35.7-142.8c3.5-14-3-28.5-16-35s-28-1-35.8 9.7l-160 200C3.1 235.1 0 245.3 0 256z'/%3E%3C/svg%3E">
-  <meta name="description" content="Join the Velocity Sports club program. Access sizing saver tools and collect training loyalty points.">
-  
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 384 512'%3E%3Cpath fill='%23000000' d='M0 256c0 17.7 14.3 32 32 32h143.7l-35.7 142.8c-3.5 14 3 28.5 16 35s28 1 35.8-9.7l160-200c9.4-11.8 10.4-28.2 2.5-41.1s-22-21-37-21H208.3l35.7-142.8c3.5-14-3-28.5-16-35s-28-1-35.8 9.7l-160 200C3.1 235.1 0 245.3 0 256z'/%3E%3C/svg%3E">
+  <meta name="description"
+    content="Join the Velocity Sports club program. Access sizing saver tools and collect training loyalty points.">
+
   <!-- FontAwesome Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
   <!-- Local Styles -->
   <link rel="stylesheet" href="assets/css/bootstrap.min.css">
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/dark.css">
   <link rel="stylesheet" href="assets/css/animations.css">
-  
+
   <!-- Theme Toggle Handler -->
   <script src="assets/js/theme-toggle.js"></script>
 </head>
+
 <body class="d-flex flex-column min-vh-100">
+
+  <!-- Float Toolbar for Theme and RTL -->
+  <div class="position-absolute top-0 end-0 p-3 d-flex gap-2" style="z-index: 1050;">
+    <button class="nav-icon-btn theme-toggle-btn" aria-label="Toggle theme" style="border: 1px solid var(--border-color); border-radius: 50%; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; background-color: var(--surface);">
+      <i class="fas fa-moon"></i>
+    </button>
+    <button class="nav-icon-btn rtl-toggle-btn" aria-label="Toggle RTL layout" style="border: 1px solid var(--border-color); border-radius: 50%; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; background-color: var(--surface); font-size: 0.8rem; font-weight: 700;">RTL</button>
+  </div>
 
   <!-- Header Brandname -->
   <header class="py-4 text-center">
-    <a class="brand-logo-global" href="index.html"><i class="fas fa-bolt-lightning brand-logo-icon"></i>VELOCITY<span>SPORTS</span></a>
+    <a class="brand-logo-global" href="index.html"><i
+        class="fas fa-bolt-lightning brand-logo-icon"></i>VELOCITY<span>SPORTS</span></a>
   </header>
 
   <!-- Signup Form Section -->
   <main class="flex-grow-1 d-flex align-items-center justify-content-center py-4">
     <div class="container">
       <div class="row justify-content-center">
-        
+
         <!-- Registration Form -->
         <div class="col-lg-5 col-md-7">
           <div class="card p-4 p-md-5 border shadow-sm" style="background-color: var(--surface);">
@@ -39,8 +52,9 @@
               <h2 class="font-headings fw-bold text-uppercase m-0">Create Account</h2>
               <p class="text-secondary text-sm mt-1">Start tracking your athletic rewards profile.</p>
             </div>
-            
-            <form onsubmit="event.preventDefault(); window.showNotificationToast('Account created successfully!', 'success'); setTimeout(() => { window.location.href='login.html'; }, 1000);">
+
+            <form
+              onsubmit="event.preventDefault(); const p = document.getElementById('signup-password').value; const cp = document.getElementById('signup-confirm-password').value; if(p !== cp) { window.showNotificationToast('Passwords do not match!', 'error'); return false; } window.showNotificationToast('Account created successfully!', 'success'); setTimeout(() => { window.location.href='login.html'; }, 1000);">
               <div class="mb-3">
                 <label for="signup-name" class="form-label">Full Name *</label>
                 <input type="text" class="form-control" id="signup-name" required placeholder="e.g. John Doe">
@@ -51,12 +65,33 @@
               </div>
               <div class="mb-3">
                 <label for="signup-password" class="form-label">Password *</label>
-                <input type="password" class="form-control" id="signup-password" required>
+                <div class="position-relative">
+                  <input type="password" class="form-control pe-5" id="signup-password" required
+                    placeholder="******** ">
+                  <button type="button"
+                    class="btn position-absolute end-0 top-50 translate-middle-y me-2 p-0 border-0 bg-transparent text-secondary toggle-password-btn"
+                    aria-label="Toggle password visibility" data-target="#signup-password">
+                    <i class="far fa-eye"></i>
+                  </button>
+                </div>
               </div>
-              
+              <div class="mb-3">
+                <label for="signup-confirm-password" class="form-label">Confirm Password *</label>
+                <div class="position-relative">
+                  <input type="password" class="form-control pe-5" id="signup-confirm-password" required
+                    placeholder="******** ">
+                  <button type="button"
+                    class="btn position-absolute end-0 top-50 translate-middle-y me-2 p-0 border-0 bg-transparent text-secondary toggle-password-btn"
+                    aria-label="Toggle password visibility" data-target="#signup-confirm-password">
+                    <i class="far fa-eye"></i>
+                  </button>
+                </div>
+              </div>
+
               <!-- Sports preference checkboxes -->
               <div class="mb-4">
-                <label class="form-label text-sm fw-bold font-headings text-uppercase" style="letter-spacing:0.5px;">Favorite Sports Discipline</label>
+                <label class="form-label text-sm fw-bold font-headings text-uppercase"
+                  style="letter-spacing:0.5px;">Favorite Sports Discipline</label>
                 <div class="row g-2">
                   <div class="col-6">
                     <div class="form-check">
@@ -87,7 +122,8 @@
 
               <div class="form-check mb-4">
                 <input class="form-check-input" type="checkbox" id="agreeTerms" required>
-                <label class="form-check-label text-sm text-secondary" for="agreeTerms">I agree to the Velocity terms & privacy *</label>
+                <label class="form-check-label text-sm text-secondary" for="agreeTerms">I agree to the Velocity terms &
+                  privacy *</label>
               </div>
 
               <button type="submit" class="btn btn-sport btn-sport-primary w-100 py-3 mb-3">Register Now</button>
@@ -99,12 +135,15 @@
 
             <!-- Social Logins -->
             <div class="d-flex gap-2 mb-4">
-              <button class="btn btn-outline-secondary w-50 py-2 text-sm font-headings" aria-label="Sign up with Google"><i class="fab fa-google me-1"></i> Google</button>
-              <button class="btn btn-outline-secondary w-50 py-2 text-sm font-headings" aria-label="Sign up with Facebook"><i class="fab fa-facebook-f me-1"></i> Facebook</button>
+              <button class="btn btn-outline-secondary w-50 py-2 text-sm font-headings"
+                aria-label="Sign up with Google"><i class="fab fa-google me-1"></i> Google</button>
+              <button class="btn btn-outline-secondary w-50 py-2 text-sm font-headings"
+                aria-label="Sign up with Facebook"><i class="fab fa-facebook-f me-1"></i> Facebook</button>
             </div>
 
             <div class="text-center pt-3 border-top">
-              <p class="text-secondary text-sm m-0">Already a team member? <a href="login.html" class="text-decoration-underline font-headings fw-bold">Sign In Here</a></p>
+              <p class="text-secondary text-sm m-0">Already a team member? <a href="login.html"
+                  class="text-decoration-underline font-headings fw-bold">Sign In Here</a></p>
             </div>
           </div>
         </div>
@@ -115,7 +154,8 @@
   <!-- Footer -->
   <footer class="py-4 text-center text-secondary text-sm border-top" style="background-color: var(--surface);">
     <div class="container">
-      <p class="m-0">&copy; 2026 Velocity Sports. All Rights Reserved. | <a href="index.html" class="text-decoration-underline text-secondary">Back to Home</a></p>
+      <p class="m-0">&copy; 2026 Velocity Sports. All Rights Reserved. | <a href="index.html"
+          class="text-decoration-underline text-secondary">Back to Home</a></p>
     </div>
   </footer>
 
@@ -128,4 +168,5 @@
   <script src="assets/js/animations.js"></script>
 
 </body>
+
 </html>

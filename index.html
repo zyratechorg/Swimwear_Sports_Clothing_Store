@@ -1,17 +1,18 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en" data-bs-theme="light">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
+
   <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 384 512'%3E%3Cpath fill='%23000000' d='M0 256c0 17.7 14.3 32 32 32h143.7l-35.7 142.8c-3.5 14 3 28.5 16 35s28 1 35.8-9.7l160-200c9.4-11.8 10.4-28.2 2.5-41.1s-22-21-37-21H208.3l35.7-142.8c3.5-14-3-28.5-16-35s-28-1-35.8 9.7l-160 200C3.1 235.1 0 245.3 0 256z'/%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 384 512'%3E%3Cpath fill='%23000000' d='M0 256c0 17.7 14.3 32 32 32h143.7l-35.7 142.8c-3.5 14 3 28.5 16 35s28 1 35.8-9.7l160-200c9.4-11.8 10.4-28.2 2.5-41.1s-22-21-37-21H208.3l35.7-142.8c3.5-14-3-28.5-16-35s-28-1-35.8 9.7l-160 200C3.1 235.1 0 245.3 0 256z'/%3E%3C/svg%3E">
   <meta name="description"
     content="Commercial-grade Swimwear & Sports Clothing Store eCommerce Website. Premium performance athletic apparel, swimwear, activewear, and gym gear.">
 
   <!-- FontAwesome Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
 
   <!-- Local Styles -->
   <link rel="stylesheet" href="assets/css/bootstrap.min.css">
@@ -34,7 +35,8 @@
   <!-- Navbar -->
   <nav class="navbar navbar-expand-lg custom-navbar">
     <div class="container">
-      <a class="navbar-brand brand-logo-global" href="index.html"><i class="fas fa-bolt-lightning brand-logo-icon"></i>VELOCITY<span>SPORTS</span></a>
+      <a class="navbar-brand brand-logo-global" href="index.html"><i
+          class="fas fa-bolt-lightning brand-logo-icon"></i>VELOCITY<span>SPORTS</span></a>
 
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
         aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -51,6 +53,7 @@
               <li><a class="dropdown-menu-item dropdown-item" href="home-2.html">Activewear Focus (Home 2)</a></li>
             </ul>
           </li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
           <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
           <li class="nav-item"><a class="nav-link" href="brands.html">Brands</a></li>
           <li class="nav-item"><a class="nav-link" href="team-order.html">Team Wear</a></li>
@@ -63,6 +66,9 @@
           <button class="nav-icon-btn theme-toggle-btn" aria-label="Toggle theme">
             <i class="fas fa-moon"></i>
           </button>
+
+          <!-- RTL Toggle -->
+          <button class="nav-icon-btn rtl-toggle-btn" aria-label="Toggle RTL layout" style="font-size: 0.85rem; font-weight: 700; min-width: 38px;">RTL</button>
 
           <!-- Wishlist Link -->
           <a href="wishlist.html" class="nav-icon-btn" aria-label="Wishlist">
@@ -99,8 +105,7 @@
             enhance your performance.</p>
           <div class="d-flex justify-content-center gap-3 hero-buttons">
             <a href="shop.html" class="btn btn-sport btn-sport-primary">Shop Swimwear</a>
-            <a href="team-order.html" class="btn btn-sport btn-sport-secondary text-white border-white">Team
-              Uniforms</a>
+            <a href="team-order.html" class="btn btn-sport btn-sport-secondary">Team Uniforms</a>
           </div>
         </div>
       </div>
@@ -170,23 +175,23 @@
         <a href="shop.html" class="btn btn-sport btn-sport-secondary d-none d-md-inline-block">View All Products</a>
       </div>
 
-      <div class="row g-4 product-stagger-grid equal-height-row">
+      <div class="row g-4 product-stagger-grid equal-height-row justify-content-md-center justify-content-lg-start">
         <!-- Product 1 -->
         <div class="col-lg-3 col-md-4 col-sm-6 product-card-col">
           <div class="product-card" data-sport="swim" data-gender="women" data-brand="speedo" data-price="89.99">
             <div class="product-card-img-wrapper">
-              <img src="assets/images/swimwear/swim1.jpg" alt="Hydro-Shield Swimsuit" class="product-card-img"
+              <img src="assets/images/swimwear/feat_swimsuit.png" alt="Hydro-Shield Swimsuit" class="product-card-img"
                 loading="lazy">
               <span class="product-card-badge">Best Seller</span>
               <div class="product-card-actions">
                 <button class="product-action-btn add-to-cart-btn" data-product-id="101"
                   data-product-name="Hydro-Shield Swimsuit" data-product-price="89.99"
-                  data-product-image="assets/images/swimwear/swim1.jpg">
+                  data-product-image="assets/images/swimwear/feat_swimsuit.png">
                   <i class="fas fa-shopping-cart"></i>
                 </button>
                 <button class="product-action-btn add-to-wishlist-btn" data-product-id="101"
                   data-product-name="Hydro-Shield Swimsuit" data-product-price="89.99"
-                  data-product-image="assets/images/swimwear/swim1.jpg">
+                  data-product-image="assets/images/swimwear/feat_swimsuit.png">
                   <i class="fas fa-heart"></i>
                 </button>
               </div>
@@ -209,18 +214,18 @@
         <div class="col-lg-3 col-md-4 col-sm-6 product-card-col">
           <div class="product-card" data-sport="gym" data-gender="women" data-brand="underarmour" data-price="64.99">
             <div class="product-card-img-wrapper">
-              <img src="assets/images/activewear/active2.jpg" alt="Aero-Fit Compression Top" class="product-card-img"
+              <img src="assets/images/activewear/feat_compression_top.png" alt="Aero-Fit Compression Top" class="product-card-img"
                 loading="lazy">
               <span class="product-card-badge">New</span>
               <div class="product-card-actions">
                 <button class="product-action-btn add-to-cart-btn" data-product-id="102"
                   data-product-name="Aero-Fit Compression Top" data-product-price="64.99"
-                  data-product-image="assets/images/activewear/active2.jpg">
+                  data-product-image="assets/images/activewear/feat_compression_top.png">
                   <i class="fas fa-shopping-cart"></i>
                 </button>
                 <button class="product-action-btn add-to-wishlist-btn" data-product-id="102"
                   data-product-name="Aero-Fit Compression Top" data-product-price="64.99"
-                  data-product-image="assets/images/activewear/active2.jpg">
+                  data-product-image="assets/images/activewear/feat_compression_top.png">
                   <i class="fas fa-heart"></i>
                 </button>
               </div>
@@ -243,18 +248,18 @@
         <div class="col-lg-3 col-md-4 col-sm-6 product-card-col">
           <div class="product-card" data-sport="run" data-gender="men" data-brand="nike" data-price="120.00">
             <div class="product-card-img-wrapper">
-              <img src="assets/images/activewear/active3.jpg" alt="Velocity Dry-Fit Shorts" class="product-card-img"
+              <img src="assets/images/activewear/feat_dryfit_shorts.png" alt="Velocity Dry-Fit Shorts" class="product-card-img"
                 loading="lazy">
               <span class="product-card-badge bg-danger">Sale</span>
               <div class="product-card-actions">
                 <button class="product-action-btn add-to-cart-btn" data-product-id="103"
                   data-product-name="Velocity Dry-Fit Shorts" data-product-price="120.00"
-                  data-product-image="assets/images/activewear/active3.jpg">
+                  data-product-image="assets/images/activewear/feat_dryfit_shorts.png">
                   <i class="fas fa-shopping-cart"></i>
                 </button>
                 <button class="product-action-btn add-to-wishlist-btn" data-product-id="103"
                   data-product-name="Velocity Dry-Fit Shorts" data-product-price="120.00"
-                  data-product-image="assets/images/activewear/active3.jpg">
+                  data-product-image="assets/images/activewear/feat_dryfit_shorts.png">
                   <i class="fas fa-heart"></i>
                 </button>
               </div>
@@ -277,17 +282,17 @@
         <div class="col-lg-3 col-md-4 col-sm-6 product-card-col">
           <div class="product-card" data-sport="swim" data-gender="unisex" data-brand="speedo" data-price="29.99">
             <div class="product-card-img-wrapper">
-              <img src="assets/images/accessories/acc1.jpg" alt="Aero-Vent Swim Goggles" class="product-card-img"
+              <img src="assets/images/accessories/feat_swim_goggles.png" alt="Aero-Vent Swim Goggles" class="product-card-img"
                 loading="lazy">
               <div class="product-card-actions">
                 <button class="product-action-btn add-to-cart-btn" data-product-id="104"
                   data-product-name="Aero-Vent Swim Goggles" data-product-price="29.99"
-                  data-product-image="assets/images/accessories/acc1.jpg">
+                  data-product-image="assets/images/accessories/feat_swim_goggles.png">
                   <i class="fas fa-shopping-cart"></i>
                 </button>
                 <button class="product-action-btn add-to-wishlist-btn" data-product-id="104"
                   data-product-name="Aero-Vent Swim Goggles" data-product-price="29.99"
-                  data-product-image="assets/images/accessories/acc1.jpg">
+                  data-product-image="assets/images/accessories/feat_swim_goggles.png">
                   <i class="fas fa-heart"></i>
                 </button>
               </div>
@@ -346,27 +351,23 @@
 
         <!-- Interactive counter statistics (Glassmorphic) -->
         <div class="col-lg-5 offset-lg-1">
-          <div class="glass-panel p-5 text-center">
+          <div class="glass-panel p-5 text-center stat-counter-panel">
             <div class="row g-4">
               <div class="col-6">
-                <h3 class="display-4 fw-bold text-white counter-val counter-plus" data-target="98" data-duration="2">98+
-                </h3>
-                <p class="text-white-50 text-uppercase text-xs mt-1 mb-0">Professional Teams</p>
+                <h3 class="display-4 fw-bold counter-val counter-plus stat-counter-num" data-target="98" data-duration="2">98+</h3>
+                <p class="text-uppercase text-xs mt-1 mb-0 stat-counter-lbl">Professional Teams</p>
               </div>
               <div class="col-6">
-                <h3 class="display-4 fw-bold text-white counter-val counter-plus" data-target="15" data-duration="2.5">
-                  15</h3>
-                <p class="text-white-50 text-uppercase text-xs mt-1 mb-0">Olympic Medals</p>
+                <h3 class="display-4 fw-bold counter-val counter-plus stat-counter-num" data-target="15" data-duration="2.5">15+</h3>
+                <p class="text-uppercase text-xs mt-1 mb-0 stat-counter-lbl">Olympic Medals</p>
               </div>
               <div class="col-6">
-                <h3 class="display-4 fw-bold text-white counter-val counter-plus" data-target="50" data-duration="1.5">
-                  50k</h3>
-                <p class="text-white-50 text-uppercase text-xs mt-1 mb-0">Athletes Served</p>
+                <h3 class="display-4 fw-bold counter-val counter-plus stat-counter-num" data-target="50" data-duration="1.5">50+</h3>
+                <p class="text-uppercase text-xs mt-1 mb-0 stat-counter-lbl">Athletes Served</p>
               </div>
               <div class="col-6">
-                <h3 class="display-4 fw-bold text-white counter-val counter-plus" data-target="99" data-duration="2.2">
-                  99%</h3>
-                <p class="text-white-50 text-uppercase text-xs mt-1 mb-0">Satisfaction Rate</p>
+                <h3 class="display-4 fw-bold counter-val counter-plus stat-counter-num" data-target="99" data-duration="2.2">99+</h3>
+                <p class="text-uppercase text-xs mt-1 mb-0 stat-counter-lbl">Satisfaction Rate</p>
               </div>
             </div>
           </div>
@@ -432,20 +433,19 @@
         <!-- Review 1 -->
         <div class="col-lg-4 col-md-6">
           <div class="card h-100 p-4 border shadow-sm" style="background-color: var(--surface);">
-            <div class="text-warning mb-3">
-              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
-                class="fas fa-star"></i><i class="fas fa-star"></i>
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <div class="text-warning">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <i class="fas fa-quote-right text-muted opacity-25" style="font-size: 1.5rem;"></i>
             </div>
             <p class="text-secondary italic mb-4">"The chlorine-resistant swimsuits from Velocity have lasted me over 6
               months of intense daily training. No fading or sagging. Excellent quality!"</p>
-            <div class="d-flex align-items-center gap-3">
-              <div
-                class="rounded-circle bg-secondary d-flex align-items-center justify-content-center text-white font-headings fw-bold"
-                style="width:48px; height:48px;">
-                AM
-              </div>
+            <div class="d-flex align-items-center gap-3 mt-auto">
+              <img src="assets/images/lifestyle/review_amanda.png" alt="Amanda Miller" class="rounded-circle object-fit-cover" style="width:48px; height:48px; border: 2px solid var(--border-color);">
               <div>
-                <h6 class="m-0 text-uppercase font-headings">Amanda Miller</h6>
+                <h6 class="m-0 text-uppercase font-headings fw-bold">Amanda Miller</h6>
                 <small class="text-muted">Competitive Swimmer</small>
               </div>
             </div>
@@ -455,20 +455,19 @@
         <!-- Review 2 -->
         <div class="col-lg-4 col-md-6">
           <div class="card h-100 p-4 border shadow-sm" style="background-color: var(--surface);">
-            <div class="text-warning mb-3">
-              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
-                class="fas fa-star"></i><i class="fas fa-star"></i>
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <div class="text-warning">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <i class="fas fa-quote-right text-muted opacity-25" style="font-size: 1.5rem;"></i>
             </div>
             <p class="text-secondary italic mb-4">"Aero-Fit compression wear has completely changed my running routines.
               The muscle stability is incredible and the sweat-wicking is immediate."</p>
-            <div class="d-flex align-items-center gap-3">
-              <div
-                class="rounded-circle bg-secondary d-flex align-items-center justify-content-center text-white font-headings fw-bold"
-                style="width:48px; height:48px;">
-                DC
-              </div>
+            <div class="d-flex align-items-center gap-3 mt-auto">
+              <img src="assets/images/lifestyle/review_david.png" alt="David Carter" class="rounded-circle object-fit-cover" style="width:48px; height:48px; border: 2px solid var(--border-color);">
               <div>
-                <h6 class="m-0 text-uppercase font-headings">David Carter</h6>
+                <h6 class="m-0 text-uppercase font-headings fw-bold">David Carter</h6>
                 <small class="text-muted">Marathon Runner</small>
               </div>
             </div>
@@ -478,20 +477,19 @@
         <!-- Review 3 -->
         <div class="col-lg-4 col-md-12">
           <div class="card h-100 p-4 border shadow-sm" style="background-color: var(--surface);">
-            <div class="text-warning mb-3">
-              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
-                class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <div class="text-warning">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+              </div>
+              <i class="fas fa-quote-right text-muted opacity-25" style="font-size: 1.5rem;"></i>
             </div>
             <p class="text-secondary italic mb-4">"Ordered matching team wear uniforms for our local triathlon club. The
               customize quote form was very easy and the print logos came out high-res!"</p>
-            <div class="d-flex align-items-center gap-3">
-              <div
-                class="rounded-circle bg-secondary d-flex align-items-center justify-content-center text-white font-headings fw-bold"
-                style="width:48px; height:48px;">
-                RH
-              </div>
+            <div class="d-flex align-items-center gap-3 mt-auto">
+              <img src="assets/images/lifestyle/review_robert.png" alt="Robert Harris" class="rounded-circle object-fit-cover" style="width:48px; height:48px; border: 2px solid var(--border-color);">
               <div>
-                <h6 class="m-0 text-uppercase font-headings">Robert Harris</h6>
+                <h6 class="m-0 text-uppercase font-headings fw-bold">Robert Harris</h6>
                 <small class="text-muted">Triathlon Club Manager</small>
               </div>
             </div>
@@ -506,13 +504,14 @@
     <div class="container">
       <div class="row g-5">
         <div class="col-lg-4 col-md-6">
-          <a class="brand-logo-global mb-4" href="index.html"><i class="fas fa-bolt-lightning brand-logo-icon"></i>VELOCITY<span>SPORTS</span></a>
+          <a class="brand-logo-global mb-4" href="index.html"><i
+              class="fas fa-bolt-lightning brand-logo-icon"></i>VELOCITY<span>SPORTS</span></a>
           <p class="mb-4">Velocity Sports is a leading developer of premium, high-performance activewear, athletic
             sportswear, and swimwear templates designed for fitness lovers, athletic clubs, and professional sports
             teams worldwide.</p>
           <div class="footer-social-links">
             <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="X (formerly Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
             <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
             <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
           </div>

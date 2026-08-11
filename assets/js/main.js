@@ -11,6 +11,8 @@ document.addEventListener('DOMContentLoaded', () => {
   initCartCheckoutLogic();
   initRecentlyViewed();
   initTeamOrderLogic();
+  initPasswordToggle();
+  initRtlToggle();
 });
 
 /* ==========================================================================
@@ -727,5 +729,72 @@ function initTeamOrderLogic() {
     
     showNotificationToast(`Thank you! Enquiry for ${name} (${qty} items for ${sport}) submitted successfully.`, 'success');
     teamForm.reset();
+  });
+}
+
+/* ==========================================================================
+   11. PASSWORD TOGGLE VISIBILITY
+   ========================================================================== */
+function initPasswordToggle() {
+  document.addEventListener('click', (e) => {
+    const toggleBtn = e.target.closest('.toggle-password-btn');
+    if (!toggleBtn) return;
+    
+    const targetId = toggleBtn.getAttribute('data-target');
+    const input = targetId ? document.querySelector(targetId) : toggleBtn.parentElement.querySelector('input');
+    
+    if (input) {
+      const isPassword = input.type === 'password';
+      input.type = isPassword ? 'text' : 'password';
+      
+      const icon = toggleBtn.querySelector('i');
+      if (icon) {
+        if (isPassword) {
+          icon.classList.remove('fa-eye', 'far');
+          icon.classList.add('fa-eye-slash', 'fas');
+        } else {
+          icon.classList.remove('fa-eye-slash', 'fas');
+          icon.classList.add('fa-eye', 'far');
+        }
+      }
+    }
+  });
+}
+
+/* ==========================================================================
+   12. RTL LAYOUT TOGGLE
+   ========================================================================== */
+function initRtlToggle() {
+  const rtlToggleBtns = document.querySelectorAll('.rtl-toggle-btn');
+  
+  function updateRtlState(isRtl) {
+    if (isRtl) {
+      document.documentElement.setAttribute('dir', 'rtl');
+      localStorage.setItem('rtl', 'true');
+    } else {
+      document.documentElement.setAttribute('dir', 'ltr');
+      localStorage.setItem('rtl', 'false');
+    }
+    
+    // Update text on all toggle buttons
+    rtlToggleBtns.forEach(btn => {
+      btn.textContent = isRtl ? 'LTR' : 'RTL';
+    });
+  }
+  
+  // Set initial text state for all buttons on page load
+  const isCurrentlyRtl = localStorage.getItem('rtl') === 'true';
+  rtlToggleBtns.forEach(btn => {
+    btn.textContent = isCurrentlyRtl ? 'LTR' : 'RTL';
+  });
+  
+  // Bind click listener
+  document.addEventListener('click', (e) => {
+    const btn = e.target.closest('.rtl-toggle-btn');
+    if (!btn) return;
+    
+    e.preventDefault();
+    const currentRtl = localStorage.getItem('rtl') === 'true';
+    updateRtlState(!currentRtl);
   });
 }

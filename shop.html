@@ -9,7 +9,7 @@
   <meta name="description" content="Shop high-performance athletic apparel, swimsuits, rash guards, running leggings, shorts, and accessories from top sports brands.">
   
   <!-- FontAwesome Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
   
   <!-- Local Styles -->
   <link rel="stylesheet" href="assets/css/bootstrap.min.css">
@@ -45,6 +45,7 @@
               <li><a class="dropdown-menu-item dropdown-item" href="home-2.html">Activewear Focus (Home 2)</a></li>
             </ul>
           </li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
           <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
           <li class="nav-item"><a class="nav-link" href="brands.html">Brands</a></li>
           <li class="nav-item"><a class="nav-link" href="team-order.html">Team Wear</a></li>
@@ -56,6 +57,9 @@
           <button class="nav-icon-btn theme-toggle-btn" aria-label="Toggle theme">
             <i class="fas fa-moon"></i>
           </button>
+
+          <!-- RTL Toggle -->
+          <button class="nav-icon-btn rtl-toggle-btn" aria-label="Toggle RTL layout" style="font-size: 0.85rem; font-weight: 700; min-width: 38px;">RTL</button>
           
           <a href="wishlist.html" class="nav-icon-btn" aria-label="Wishlist">
             <i class="far fa-heart"></i>
@@ -205,13 +209,13 @@
             <div class="col-md-4 col-sm-6 product-card-col">
               <div class="product-card" data-sport="swim" data-gender="women" data-brand="speedo" data-sizes="XS,S,M" data-price="89.99">
                 <div class="product-card-img-wrapper">
-                  <img src="assets/images/swimwear/swim1.jpg" alt="Hydro-Shield Swimsuit" class="product-card-img" loading="lazy">
+                  <img src="assets/images/swimwear/feat_swimsuit.png" alt="Hydro-Shield Swimsuit" class="product-card-img" loading="lazy">
                   <span class="product-card-badge">Best Seller</span>
                   <div class="product-card-actions">
-                    <button class="product-action-btn add-to-cart-btn" data-product-id="101" data-product-name="Hydro-Shield Swimsuit" data-product-price="89.99" data-product-image="assets/images/swimwear/swim1.jpg">
+                    <button class="product-action-btn add-to-cart-btn" data-product-id="101" data-product-name="Hydro-Shield Swimsuit" data-product-price="89.99" data-product-image="assets/images/swimwear/feat_swimsuit.png">
                       <i class="fas fa-shopping-cart"></i>
                     </button>
-                    <button class="product-action-btn add-to-wishlist-btn" data-product-id="101" data-product-name="Hydro-Shield Swimsuit" data-product-price="89.99" data-product-image="assets/images/swimwear/swim1.jpg">
+                    <button class="product-action-btn add-to-wishlist-btn" data-product-id="101" data-product-name="Hydro-Shield Swimsuit" data-product-price="89.99" data-product-image="assets/images/swimwear/feat_swimsuit.png">
                       <i class="fas fa-heart"></i>
                     </button>
                   </div>
@@ -233,12 +237,12 @@
             <div class="col-md-4 col-sm-6 product-card-col">
               <div class="product-card" data-sport="gym" data-gender="women" data-brand="underarmour" data-sizes="S,M,L" data-price="64.99">
                 <div class="product-card-img-wrapper">
-                  <img src="assets/images/activewear/active2.jpg" alt="Aero-Fit Compression Top" class="product-card-img" loading="lazy">
+                  <img src="assets/images/activewear/feat_compression_top.png" alt="Aero-Fit Compression Top" class="product-card-img" loading="lazy">
                   <div class="product-card-actions">
-                    <button class="product-action-btn add-to-cart-btn" data-product-id="102" data-product-name="Aero-Fit Compression Top" data-product-price="64.99" data-product-image="assets/images/activewear/active2.jpg">
+                    <button class="product-action-btn add-to-cart-btn" data-product-id="102" data-product-name="Aero-Fit Compression Top" data-product-price="64.99" data-product-image="assets/images/activewear/feat_compression_top.png">
                       <i class="fas fa-shopping-cart"></i>
                     </button>
-                    <button class="product-action-btn add-to-wishlist-btn" data-product-id="102" data-product-name="Aero-Fit Compression Top" data-product-price="64.99" data-product-image="assets/images/activewear/active2.jpg">
+                    <button class="product-action-btn add-to-wishlist-btn" data-product-id="102" data-product-name="Aero-Fit Compression Top" data-product-price="64.99" data-product-image="assets/images/activewear/feat_compression_top.png">
                       <i class="fas fa-heart"></i>
                     </button>
                   </div>
@@ -260,13 +264,13 @@
             <div class="col-md-4 col-sm-6 product-card-col">
               <div class="product-card" data-sport="run" data-gender="men" data-brand="nike" data-sizes="M,L,XL" data-price="120.00">
                 <div class="product-card-img-wrapper">
-                  <img src="assets/images/activewear/active3.jpg" alt="Velocity Dry-Fit Shorts" class="product-card-img" loading="lazy">
+                  <img src="assets/images/activewear/feat_dryfit_shorts.png" alt="Velocity Dry-Fit Shorts" class="product-card-img" loading="lazy">
                   <span class="product-card-badge bg-danger">Sale</span>
                   <div class="product-card-actions">
-                    <button class="product-action-btn add-to-cart-btn" data-product-id="103" data-product-name="Velocity Dry-Fit Shorts" data-product-price="120.00" data-product-image="assets/images/activewear/active3.jpg">
+                    <button class="product-action-btn add-to-cart-btn" data-product-id="103" data-product-name="Velocity Dry-Fit Shorts" data-product-price="120.00" data-product-image="assets/images/activewear/feat_dryfit_shorts.png">
                       <i class="fas fa-shopping-cart"></i>
                     </button>
-                    <button class="product-action-btn add-to-wishlist-btn" data-product-id="103" data-product-name="Velocity Dry-Fit Shorts" data-product-price="120.00" data-product-image="assets/images/activewear/active3.jpg">
+                    <button class="product-action-btn add-to-wishlist-btn" data-product-id="103" data-product-name="Velocity Dry-Fit Shorts" data-product-price="120.00" data-product-image="assets/images/activewear/feat_dryfit_shorts.png">
                       <i class="fas fa-heart"></i>
                     </button>
                   </div>
@@ -557,7 +561,7 @@
           <p class="mb-4">Velocity Sports is a leading developer of premium, high-performance activewear, athletic sportswear, and swimwear templates designed for fitness lovers, athletic clubs, and professional sports teams worldwide.</p>
           <div class="footer-social-links">
             <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="X (formerly Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
             <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
             <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
           </div>

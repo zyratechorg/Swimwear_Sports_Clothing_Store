@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en" data-bs-theme="light">
 <head>
   <meta charset="UTF-8">
@@ -9,7 +9,7 @@
   <meta name="description" content="Get in touch with Velocity Sports support. Find store hours, maps, and access customer service.">
   
   <!-- FontAwesome Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
   
   <!-- Local Styles -->
   <link rel="stylesheet" href="assets/css/bootstrap.min.css">
@@ -40,6 +40,7 @@
               <li><a class="dropdown-menu-item dropdown-item" href="home-2.html">Activewear Focus (Home 2)</a></li>
             </ul>
           </li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
           <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
           <li class="nav-item"><a class="nav-link" href="brands.html">Brands</a></li>
           <li class="nav-item"><a class="nav-link" href="team-order.html">Team Wear</a></li>
@@ -51,6 +52,9 @@
           <button class="nav-icon-btn theme-toggle-btn" aria-label="Toggle theme">
             <i class="fas fa-moon"></i>
           </button>
+
+          <!-- RTL Toggle -->
+          <button class="nav-icon-btn rtl-toggle-btn" aria-label="Toggle RTL layout" style="font-size: 0.85rem; font-weight: 700; min-width: 38px;">RTL</button>
           
           <a href="wishlist.html" class="nav-icon-btn" aria-label="Wishlist">
             <i class="far fa-heart"></i>
@@ -110,12 +114,12 @@
           </form>
 
           <!-- WhatsApp Chat Button -->
-          <div class="mt-5 p-4 rounded border d-flex align-items-center justify-content-between" style="background-color: var(--surface);">
+          <div class="mt-5 p-4 rounded border d-flex flex-column flex-sm-row align-items-center justify-content-between gap-3 text-center text-sm-start" style="background-color: var(--surface);">
             <div>
               <h5 class="m-0 font-headings text-uppercase fw-bold"><i class="fab fa-whatsapp me-2 text-success"></i> Chat on WhatsApp</h5>
               <p class="text-secondary text-sm m-0 mt-1">Chat directly with a sales assistant for quick quotes.</p>
             </div>
-            <a href="https://wa.me/1234567890" target="_blank" class="btn btn-success py-2 px-4 font-headings text-sm" style="font-weight:700;">Open Chat</a>
+            <a href="https://wa.me/1234567890" target="_blank" class="btn btn-success py-2 px-4 font-headings text-sm w-100 w-sm-auto" style="font-weight:700;">Open Chat</a>
           </div>
         </div>
 
@@ -131,6 +135,15 @@
             <div class="col-sm-6">
               <h6 class="text-uppercase font-headings mb-2" style="letter-spacing:1px;"><i class="far fa-clock me-2 text-primary"></i> Opening Hours</h6>
               <p class="text-secondary text-sm">Monday - Friday: 9am - 8pm<br>Saturday: 10am - 6pm<br>Sunday: Closed</p>
+            </div>
+            <div class="col-12 mt-2">
+              <h6 class="text-uppercase font-headings mb-3" style="letter-spacing:1px;"><i class="fas fa-share-nodes me-2 text-primary"></i> Connect With Us</h6>
+              <div class="contact-social-links d-flex gap-3">
+                <a href="#" class="contact-social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="contact-social-icon" aria-label="X (formerly Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#" class="contact-social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="contact-social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              </div>
             </div>
           </div>
 
@@ -153,7 +166,7 @@
           <p class="mb-4">Velocity Sports is a leading developer of premium, high-performance activewear, athletic sportswear, and swimwear templates designed for fitness lovers, athletic clubs, and professional sports teams worldwide.</p>
           <div class="footer-social-links">
             <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="X (formerly Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
             <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
             <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
           </div>

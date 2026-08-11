@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en" data-bs-theme="light">
 <head>
   <meta charset="UTF-8">
@@ -9,7 +9,7 @@
   <meta name="description" content="Request custom sportswear, matching swimwear, running kits, and team uniforms. Bulk athletic orders.">
   
   <!-- FontAwesome Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
   
   <!-- Local Styles -->
   <link rel="stylesheet" href="assets/css/bootstrap.min.css">
@@ -40,6 +40,7 @@
               <li><a class="dropdown-menu-item dropdown-item" href="home-2.html">Activewear Focus (Home 2)</a></li>
             </ul>
           </li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
           <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
           <li class="nav-item"><a class="nav-link" href="brands.html">Brands</a></li>
           <li class="nav-item"><a class="nav-link" href="team-order.html">Team Wear</a></li>
@@ -51,6 +52,9 @@
           <button class="nav-icon-btn theme-toggle-btn" aria-label="Toggle theme">
             <i class="fas fa-moon"></i>
           </button>
+
+          <!-- RTL Toggle -->
+          <button class="nav-icon-btn rtl-toggle-btn" aria-label="Toggle RTL layout" style="font-size: 0.85rem; font-weight: 700; min-width: 38px;">RTL</button>
           
           <a href="wishlist.html" class="nav-icon-btn" aria-label="Wishlist">
             <i class="far fa-heart"></i>
@@ -84,7 +88,7 @@
         <!-- Info column -->
         <div class="col-lg-5">
           <span class="text-warning text-uppercase fw-bold" style="font-size:0.85rem; letter-spacing:1px;">Club & School Supply</span>
-          <h2 class="display-5 text-uppercase fw-bold mt-2">Equip Your Athletes</h2>
+          <h2 class="display-5 text-uppercase mt-2">Equip Your Athletes</h2>
           <p class="my-4 text-secondary">Whether representing a varsity club, high school swimming league, or professional fitness gym, Velocity Sports develops high-end matching jerseys, swimwear, compression gear, and accessory packs.</p>
           
           <!-- Key advantages checklist -->
@@ -95,7 +99,7 @@
             <li class="mb-3 d-flex align-items-center gap-2"><i class="fas fa-check-circle text-primary"></i> <span>Sizing kits provided for fitting checks</span></li>
           </ul>
 
-          <div class="p-4 rounded border bg-light">
+          <div class="p-4 rounded border need-help-card">
             <h5 class="text-uppercase font-headings mb-2">Need Help?</h5>
             <p class="text-secondary text-sm m-0">Send email to <a href="mailto:teams@velocitysports.com">teams@velocitysports.com</a> or talk to an agent on <a href="contact.html">WhatsApp Chat</a>.</p>
           </div>
@@ -159,8 +163,11 @@
                 </div>
 
                 <div class="col-12">
-                  <label for="logo-upload" class="form-label">Upload Team Logo (UI placeholder)</label>
-                  <input class="form-control" type="file" id="logo-upload">
+                  <label for="logo-upload" class="form-label">Upload Team Logo</label>
+                  <div class="input-group">
+                    <span class="input-group-text"><i class="fas fa-paperclip"></i></span>
+                    <input class="form-control" type="file" id="logo-upload">
+                  </div>
                   <div class="form-text text-sm">Please upload high-res vector files (.EPS, .SVG, .PNG) for print.</div>
                 </div>
 
@@ -190,7 +197,7 @@
           <p class="mb-4">Velocity Sports is a leading developer of premium, high-performance activewear, athletic sportswear, and swimwear templates designed for fitness lovers, athletic clubs, and professional sports teams worldwide.</p>
           <div class="footer-social-links">
             <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="X (formerly Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
             <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
             <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
           </div>

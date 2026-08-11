@@ -1,75 +1,88 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en" data-bs-theme="light">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
+
   <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 384 512'%3E%3Cpath fill='%23000000' d='M0 256c0 17.7 14.3 32 32 32h143.7l-35.7 142.8c-3.5 14 3 28.5 16 35s28 1 35.8-9.7l160-200c9.4-11.8 10.4-28.2 2.5-41.1s-22-21-37-21H208.3l35.7-142.8c3.5-14-3-28.5-16-35s-28-1-35.8 9.7l-160 200C3.1 235.1 0 245.3 0 256z'/%3E%3C/svg%3E">
-  <meta name="description" content="Premium activewear, running gear, compression top and athletic fitness accessories. Velocity Sports eCommerce Homepage 2.">
-  
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 384 512'%3E%3Cpath fill='%23000000' d='M0 256c0 17.7 14.3 32 32 32h143.7l-35.7 142.8c-3.5 14 3 28.5 16 35s28 1 35.8-9.7l160-200c9.4-11.8 10.4-28.2 2.5-41.1s-22-21-37-21H208.3l35.7-142.8c3.5-14-3-28.5-16-35s-28-1-35.8 9.7l-160 200C3.1 235.1 0 245.3 0 256z'/%3E%3C/svg%3E">
+  <meta name="description"
+    content="Premium activewear, running gear, compression top and athletic fitness accessories. Velocity Sports eCommerce Homepage 2.">
+
   <!-- FontAwesome Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
   <!-- Local Styles -->
   <link rel="stylesheet" href="assets/css/bootstrap.min.css">
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/dark.css">
   <link rel="stylesheet" href="assets/css/animations.css">
-  
+
   <!-- Theme Toggle Handler -->
   <script src="assets/js/theme-toggle.js"></script>
 </head>
+
 <body>
 
   <!-- Top Announcement Bar -->
-  <div class="bg-dark text-white text-center py-2 fs-7" style="font-size: 0.8rem; letter-spacing: 1px; font-family: var(--font-headings); font-weight:600;">
+  <div class="bg-dark text-white text-center py-2 fs-7"
+    style="font-size: 0.8rem; letter-spacing: 1px; font-family: var(--font-headings); font-weight:600;">
     GET 10% OFF YOUR FIRST ORDER | REWARDS LOYALTY CLUB NOW OPEN
   </div>
 
   <!-- Navbar -->
   <nav class="navbar navbar-expand-lg custom-navbar">
     <div class="container">
-      <a class="navbar-brand brand-logo-global" href="index.html"><i class="fas fa-bolt-lightning brand-logo-icon"></i>VELOCITY<span>SPORTS</span></a>
-      
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+      <a class="navbar-brand brand-logo-global" href="index.html"><i
+          class="fas fa-bolt-lightning brand-logo-icon"></i>VELOCITY<span>SPORTS</span></a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+        aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
-      
+
       <div class="collapse navbar-collapse" id="mainNavbar">
         <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
           <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="#" id="homeDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Home</a>
+            <a class="nav-link dropdown-toggle" href="#" id="homeDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">Home</a>
             <ul class="dropdown-menu border-0 shadow-sm" aria-labelledby="homeDropdown">
               <li><a class="dropdown-menu-item dropdown-item" href="index.html">Swimwear Focus (Home 1)</a></li>
               <li><a class="dropdown-menu-item dropdown-item" href="home-2.html">Activewear Focus (Home 2)</a></li>
             </ul>
           </li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
           <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
           <li class="nav-item"><a class="nav-link" href="brands.html">Brands</a></li>
           <li class="nav-item"><a class="nav-link" href="team-order.html">Team Wear</a></li>
           <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
           <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
         </ul>
-        
+
         <div class="d-flex align-items-center gap-3">
           <!-- Theme Toggle -->
           <button class="nav-icon-btn theme-toggle-btn" aria-label="Toggle theme">
             <i class="fas fa-moon"></i>
           </button>
-          
+
+          <!-- RTL Toggle -->
+          <button class="nav-icon-btn rtl-toggle-btn" aria-label="Toggle RTL layout"
+            style="font-size: 0.85rem; font-weight: 700; min-width: 38px;">RTL</button>
+
           <!-- Wishlist -->
           <a href="wishlist.html" class="nav-icon-btn" aria-label="Wishlist">
             <i class="far fa-heart"></i>
             <span class="nav-badge wishlist-count-badge">0</span>
           </a>
-          
+
           <!-- Cart -->
           <a href="cart.html" class="nav-icon-btn" aria-label="Shopping Cart">
             <i class="fas fa-shopping-bag"></i>
             <span class="nav-badge cart-count-badge">0</span>
           </a>
-          
+
           <a href="login.html" class="btn btn-sport btn-sport-primary py-2 px-3 text-sm">Login</a>
         </div>
       </div>
@@ -77,16 +90,20 @@
   </nav>
 
   <!-- Hero Section (Activewear Focus) -->
-  <section class="position-relative overflow-hidden text-white d-flex align-items-center" style="min-height: 80vh; background: linear-gradient(135deg, rgba(15,23,42,0.9) 0%, rgba(15,23,42,0.3) 100%), url('assets/images/hero/hero2.jpg') no-repeat center center/cover;">
+  <section class="position-relative overflow-hidden text-white d-flex align-items-center"
+    style="min-height: 80vh; background: linear-gradient(135deg, rgba(15,23,42,0.9) 0%, rgba(15,23,42,0.3) 100%), url('assets/images/hero/hero2.jpg') no-repeat center center/cover;">
     <div class="container py-5">
       <div class="row justify-content-center text-center">
         <div class="col-lg-8">
-          <span class="badge bg-warning text-dark text-uppercase px-3 py-2 mb-3 hero-subtitle" style="letter-spacing: 2px; font-weight:700;">Aero-Vent Active Tech</span>
-          <h1 class="display-3 fw-bold text-white mb-3 hero-title text-uppercase">Unlock your <br><span style="color: var(--highlight);">Maximum</span> potential.</h1>
-          <p class="lead mb-4 text-white-50 hero-desc">High-compression fits and premium breathable fabrics designed to optimize sweat-wicking during high-intensity training sessions.</p>
+          <span class="badge bg-warning text-dark text-uppercase px-3 py-2 mb-3 hero-subtitle"
+            style="letter-spacing: 2px; font-weight:700;">Aero-Vent Active Tech</span>
+          <h1 class="display-3 fw-bold text-white mb-3 hero-title text-uppercase">Unlock your <br><span
+              style="color: var(--highlight);">Maximum</span> potential.</h1>
+          <p class="lead mb-4 text-white-50 hero-desc">High-compression fits and premium breathable fabrics designed to
+            optimize sweat-wicking during high-intensity training sessions.</p>
           <div class="d-flex justify-content-center gap-3 hero-buttons">
             <a href="shop.html" class="btn btn-sport btn-sport-highlight">Explore Activewear</a>
-            <a href="brands.html" class="btn btn-sport btn-sport-secondary text-white border-white">Our Brands</a>
+            <a href="brands.html" class="btn btn-sport btn-sport-secondary">Our Brands</a>
           </div>
         </div>
       </div>
@@ -99,27 +116,30 @@
       <div class="row g-4">
         <!-- Card 1 -->
         <div class="col-md-6">
-          <div class="position-relative overflow-hidden rounded-lg shadow-sm" style="height: 320px; background: linear-gradient(to right, rgba(15,23,42,0.85), rgba(15,23,42,0.2)), url('assets/images/lifestyle/life1.jpg') no-repeat center center/cover;">
+          <div class="position-relative overflow-hidden rounded-lg shadow-sm"
+            style="height: 320px; background: linear-gradient(to right, rgba(15,23,42,0.85), rgba(15,23,42,0.2)), url('assets/images/lifestyle/life1.jpg') no-repeat center center/cover;">
             <div class="p-5 h-100 d-flex flex-column justify-content-center text-white">
-              <span class="text-warning text-uppercase fw-bold mb-1" style="font-size:0.85rem; letter-spacing:1px;">New Arrivals</span>
+              <span class="text-warning text-uppercase fw-bold mb-1" style="font-size:0.85rem; letter-spacing:1px;">New
+                Arrivals</span>
               <h3 class="display-6 text-white text-uppercase fw-bold">Athletic compression</h3>
-              <p class="text-white-50 text-sm">Enhance muscular stability & rapid blood circulation.</p>
               <div>
                 <a href="shop.html" class="btn btn-sport btn-sport-accent py-2 px-4 mt-2">Shop Compression</a>
               </div>
             </div>
           </div>
         </div>
-        
+
         <!-- Card 2 -->
         <div class="col-md-6">
-          <div class="position-relative overflow-hidden rounded-lg shadow-sm" style="height: 320px; background: linear-gradient(to right, rgba(15,23,42,0.85), rgba(15,23,42,0.2)), url('assets/images/lifestyle/life2.jpg') no-repeat center center/cover;">
+          <div class="position-relative overflow-hidden rounded-lg shadow-sm"
+            style="height: 320px; background: linear-gradient(to right, rgba(15,23,42,0.85), rgba(15,23,42,0.2)), url('assets/images/lifestyle/life2.jpg') no-repeat center center/cover;">
             <div class="p-5 h-100 d-flex flex-column justify-content-center text-white">
-              <span class="text-accent text-uppercase fw-bold mb-1" style="font-size:0.85rem; letter-spacing:1px;">Club & School Orders</span>
+              <span class="text-accent text-uppercase fw-bold mb-1" style="font-size:0.85rem; letter-spacing:1px;">Club
+                & School Orders</span>
               <h3 class="display-6 text-white text-uppercase fw-bold">Custom team wear</h3>
-              <p class="text-white-50 text-sm">Premium matching uniforms for swimming, athletics, and gym clubs.</p>
               <div>
-                <a href="team-order.html" class="btn btn-sport btn-sport-primary py-2 px-4 mt-2 text-white border-white">Request Team Quote</a>
+                <a href="team-order.html"
+                  class="btn btn-sport btn-sport-primary py-2 px-4 mt-2 text-white border-white">Request Team Quote</a>
               </div>
             </div>
           </div>
@@ -131,7 +151,8 @@
   <!-- Best Sellers Grid -->
   <section class="section-padding bg-light" style="background-color: rgba(15,23,42,0.02) !important;">
     <div class="container">
-      <div class="d-flex justify-content-between align-items-end mb-5 section-header-gsap">
+      <div
+        class="d-flex flex-column flex-sm-row justify-content-between align-items-start align-items-sm-end gap-3 mb-5 section-header-gsap">
         <div>
           <h2 class="display-5 text-uppercase m-0">Top Activewear Picks</h2>
           <p class="text-secondary mt-2 mb-0">High-performance gear built for athletic consistency.</p>
@@ -139,18 +160,23 @@
         <a href="shop.html" class="btn btn-sport btn-sport-secondary">View All Activewear</a>
       </div>
 
-      <div class="row g-4 product-stagger-grid equal-height-row">
+      <div class="row g-4 product-stagger-grid equal-height-row justify-content-md-center justify-content-lg-start">
         <!-- Card 1 -->
         <div class="col-lg-3 col-md-4 col-sm-6 product-card-col">
           <div class="product-card" data-sport="gym" data-gender="women" data-brand="nike" data-price="75.00">
             <div class="product-card-img-wrapper">
-              <img src="assets/images/activewear/active1.jpg" alt="Aero-Vent Performance Tights" class="product-card-img" loading="lazy">
+              <img src="assets/images/activewear/active1.jpg" alt="Aero-Vent Performance Tights"
+                class="product-card-img" loading="lazy">
               <span class="product-card-badge">Best Seller</span>
               <div class="product-card-actions">
-                <button class="product-action-btn add-to-cart-btn" data-product-id="201" data-product-name="Aero-Vent Performance Tights" data-product-price="75.00" data-product-image="assets/images/activewear/active1.jpg">
+                <button class="product-action-btn add-to-cart-btn" data-product-id="201"
+                  data-product-name="Aero-Vent Performance Tights" data-product-price="75.00"
+                  data-product-image="assets/images/activewear/active1.jpg">
                   <i class="fas fa-shopping-cart"></i>
                 </button>
-                <button class="product-action-btn add-to-wishlist-btn" data-product-id="201" data-product-name="Aero-Vent Performance Tights" data-product-price="75.00" data-product-image="assets/images/activewear/active1.jpg">
+                <button class="product-action-btn add-to-wishlist-btn" data-product-id="201"
+                  data-product-name="Aero-Vent Performance Tights" data-product-price="75.00"
+                  data-product-image="assets/images/activewear/active1.jpg">
                   <i class="fas fa-heart"></i>
                 </button>
               </div>
@@ -159,7 +185,8 @@
               <span class="product-card-category">Activewear</span>
               <h5 class="product-card-title"><a href="product-details.html">Aero-Vent Performance Tights</a></h5>
               <div class="product-card-rating">
-                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (112)
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i> (112)
               </div>
               <div class="product-card-bottom">
                 <span class="product-card-price price">$75.00</span>
@@ -172,12 +199,17 @@
         <div class="col-lg-3 col-md-4 col-sm-6 product-card-col">
           <div class="product-card" data-sport="run" data-gender="men" data-brand="underarmour" data-price="45.99">
             <div class="product-card-img-wrapper">
-              <img src="assets/images/activewear/active4.jpg" alt="Velocity Training Shorts" class="product-card-img" loading="lazy">
+              <img src="assets/images/activewear/active4.jpg" alt="Velocity Training Shorts" class="product-card-img"
+                loading="lazy">
               <div class="product-card-actions">
-                <button class="product-action-btn add-to-cart-btn" data-product-id="202" data-product-name="Velocity Training Shorts" data-product-price="45.99" data-product-image="assets/images/activewear/active4.jpg">
+                <button class="product-action-btn add-to-cart-btn" data-product-id="202"
+                  data-product-name="Velocity Training Shorts" data-product-price="45.99"
+                  data-product-image="assets/images/activewear/active4.jpg">
                   <i class="fas fa-shopping-cart"></i>
                 </button>
-                <button class="product-action-btn add-to-wishlist-btn" data-product-id="202" data-product-name="Velocity Training Shorts" data-product-price="45.99" data-product-image="assets/images/activewear/active4.jpg">
+                <button class="product-action-btn add-to-wishlist-btn" data-product-id="202"
+                  data-product-name="Velocity Training Shorts" data-product-price="45.99"
+                  data-product-image="assets/images/activewear/active4.jpg">
                   <i class="fas fa-heart"></i>
                 </button>
               </div>
@@ -186,7 +218,8 @@
               <span class="product-card-category">Running Gear</span>
               <h5 class="product-card-title"><a href="product-details.html">Velocity Training Shorts</a></h5>
               <div class="product-card-rating">
-                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (36)
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="far fa-star"></i> (36)
               </div>
               <div class="product-card-bottom">
                 <span class="product-card-price price">$45.99</span>
@@ -199,13 +232,18 @@
         <div class="col-lg-3 col-md-4 col-sm-6 product-card-col">
           <div class="product-card" data-sport="swim" data-gender="men" data-brand="arena" data-price="55.00">
             <div class="product-card-img-wrapper">
-              <img src="assets/images/swimwear/swim3.jpg" alt="Aero-Blade Jammer Swim Shorts" class="product-card-img" loading="lazy">
+              <img src="assets/images/swimwear/swim3.jpg" alt="Aero-Blade Jammer Swim Shorts" class="product-card-img"
+                loading="lazy">
               <span class="product-card-badge">Sale</span>
               <div class="product-card-actions">
-                <button class="product-action-btn add-to-cart-btn" data-product-id="203" data-product-name="Aero-Blade Jammer Swim Shorts" data-product-price="55.00" data-product-image="assets/images/swimwear/swim3.jpg">
+                <button class="product-action-btn add-to-cart-btn" data-product-id="203"
+                  data-product-name="Aero-Blade Jammer Swim Shorts" data-product-price="55.00"
+                  data-product-image="assets/images/swimwear/swim3.jpg">
                   <i class="fas fa-shopping-cart"></i>
                 </button>
-                <button class="product-action-btn add-to-wishlist-btn" data-product-id="203" data-product-name="Aero-Blade Jammer Swim Shorts" data-product-price="55.00" data-product-image="assets/images/swimwear/swim3.jpg">
+                <button class="product-action-btn add-to-wishlist-btn" data-product-id="203"
+                  data-product-name="Aero-Blade Jammer Swim Shorts" data-product-price="55.00"
+                  data-product-image="assets/images/swimwear/swim3.jpg">
                   <i class="fas fa-heart"></i>
                 </button>
               </div>
@@ -214,7 +252,8 @@
               <span class="product-card-category">Swimwear</span>
               <h5 class="product-card-title"><a href="product-details.html">Aero-Blade Jammer Swim Shorts</a></h5>
               <div class="product-card-rating">
-                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (64)
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (64)
               </div>
               <div class="product-card-bottom">
                 <span class="product-card-price price"><del>$70.00</del>$55.00</span>
@@ -227,12 +266,17 @@
         <div class="col-lg-3 col-md-4 col-sm-6 product-card-col">
           <div class="product-card" data-sport="gym" data-gender="unisex" data-brand="adidas" data-price="39.99">
             <div class="product-card-img-wrapper">
-              <img src="assets/images/accessories/acc2.jpg" alt="Core Hybrid Gym Bag" class="product-card-img" loading="lazy">
+              <img src="assets/images/accessories/acc2.jpg" alt="Core Hybrid Gym Bag" class="product-card-img"
+                loading="lazy">
               <div class="product-card-actions">
-                <button class="product-action-btn add-to-cart-btn" data-product-id="204" data-product-name="Core Hybrid Gym Bag" data-product-price="39.99" data-product-image="assets/images/accessories/acc2.jpg">
+                <button class="product-action-btn add-to-cart-btn" data-product-id="204"
+                  data-product-name="Core Hybrid Gym Bag" data-product-price="39.99"
+                  data-product-image="assets/images/accessories/acc2.jpg">
                   <i class="fas fa-shopping-cart"></i>
                 </button>
-                <button class="product-action-btn add-to-wishlist-btn" data-product-id="204" data-product-name="Core Hybrid Gym Bag" data-product-price="39.99" data-product-image="assets/images/accessories/acc2.jpg">
+                <button class="product-action-btn add-to-wishlist-btn" data-product-id="204"
+                  data-product-name="Core Hybrid Gym Bag" data-product-price="39.99"
+                  data-product-image="assets/images/accessories/acc2.jpg">
                   <i class="fas fa-heart"></i>
                 </button>
               </div>
@@ -241,7 +285,8 @@
               <span class="product-card-category">Accessories</span>
               <h5 class="product-card-title"><a href="product-details.html">Core Hybrid Gym Bag</a></h5>
               <div class="product-card-rating">
-                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (98)
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i> (98)
               </div>
               <div class="product-card-bottom">
                 <span class="product-card-price price">$39.99</span>
@@ -254,17 +299,19 @@
   </section>
 
   <!-- Interactive size guide preview or fitness program (Loyalty Rewards Section) -->
-  <section class="section-padding bg-dark text-white">
+  <section class="section-padding bg-dark text-white loyalty-rewards-section">
     <div class="container">
       <div class="row align-items-center g-5">
         <div class="col-md-6">
-          <span class="text-warning text-uppercase fw-bold d-block mb-2" style="font-size: 0.85rem; letter-spacing:1.5px;">Velocity Club Perks</span>
+          <span class="text-warning text-uppercase fw-bold d-block mb-2"
+            style="font-size: 0.85rem; letter-spacing:1.5px;">Velocity Club Perks</span>
           <h2 class="display-5 text-white text-uppercase fw-bold">Loyalty Rewards & Member Program</h2>
-          <p class="text-white-50 mt-3 mb-4">Earn points on every activewear purchase, get access to early collection launches, custom fit guides, free shipping, and athlete club events near you.</p>
+          <p class="text-white-50 mt-3 mb-4">Earn points on every activewear purchase, get access to early collection
+            launches, custom fit guides, free shipping, and athlete club events near you.</p>
           <div class="row g-3">
             <div class="col-6">
               <div class="p-3 border border-secondary rounded">
-                <h4 class="text-white mb-1">5% Points</h4>
+                <h4 class="text-white mb-1">Back 5% Points</h4>
                 <small class="text-white-50">Back on every purchase</small>
               </div>
             </div>
@@ -279,7 +326,8 @@
         <div class="col-md-5 offset-md-1">
           <div class="glass-panel p-4 text-center">
             <h4 class="text-white text-uppercase mb-3">Join Velocity Club</h4>
-            <p class="text-white-50 text-sm">Become a premium member and start tracking your fitness rewards program today.</p>
+            <p class="text-white-50 text-sm">Become a premium member and start tracking your fitness rewards program
+              today.</p>
             <form class="mt-4">
               <input type="text" placeholder="Full Name" class="form-control mb-3" required>
               <input type="email" placeholder="Email Address" class="form-control mb-3" required>
@@ -292,13 +340,16 @@
   </section>
 
   <!-- Section 1: Fit Advisor / Size Finder -->
-  <section class="section-padding bg-light" style="background-color: rgba(15,23,42,0.01) !important; border-top: 1px solid var(--border-color);">
+  <section class="section-padding bg-light"
+    style="background-color: rgba(15,23,42,0.01) !important; border-top: 1px solid var(--border-color);">
     <div class="container">
       <div class="row align-items-center g-5">
         <div class="col-lg-5">
-          <span class="text-warning text-uppercase fw-bold" style="font-size:0.85rem; letter-spacing:1px;">Smart Size Finder</span>
-          <h2 class="display-5 text-uppercase fw-bold mt-2">Find Your Perfect Fit</h2>
-          <p class="my-4 text-secondary">Avoid returning apparel. Move the sliders to select your body parameters, and our Fit Advisor will calculate your recommended size immediately.</p>
+          <span class="text-warning text-uppercase fw-bold" style="font-size:0.85rem; letter-spacing:1px;">Smart Size
+            Finder</span>
+          <h2 class="display-5 text-uppercase mt-2">Find Your Perfect Fit</h2>
+          <p class="my-4 text-secondary">Avoid returning apparel. Move the sliders to select your body parameters, and
+            our Fit Advisor will calculate your recommended size immediately.</p>
           <div class="p-3 border rounded bg-white" style="background-color: var(--surface) !important;">
             <span class="text-secondary text-sm">Recommended Activewear Size:</span>
             <h3 class="text-primary font-headings fw-bold m-0 mt-1" id="fit-result-size">M (Medium)</h3>
@@ -308,15 +359,19 @@
         <div class="col-lg-6 offset-lg-1">
           <div class="card p-4 border" style="background-color: var(--surface);">
             <h4 class="text-uppercase font-headings mb-4 text-center">Fit Parameters</h4>
-            
+
             <div class="mb-4">
-              <label for="fit-height" class="form-label font-headings fw-bold text-sm">Height: <span id="fit-height-val">175 cm</span></label>
-              <input type="range" class="form-range" min="150" max="210" value="175" id="fit-height" oninput="document.getElementById('fit-height-val').textContent = this.value + ' cm'; calculateFit();">
+              <label for="fit-height" class="form-label font-headings fw-bold text-sm">Height: <span
+                  id="fit-height-val">175 cm</span></label>
+              <input type="range" class="form-range" min="150" max="210" value="175" id="fit-height"
+                oninput="document.getElementById('fit-height-val').textContent = this.value + ' cm'; calculateFit();">
             </div>
 
             <div class="mb-4">
-              <label for="fit-weight" class="form-label font-headings fw-bold text-sm">Weight: <span id="fit-weight-val">70 kg</span></label>
-              <input type="range" class="form-range" min="45" max="120" value="70" id="fit-weight" oninput="document.getElementById('fit-weight-val').textContent = this.value + ' kg'; calculateFit();">
+              <label for="fit-weight" class="form-label font-headings fw-bold text-sm">Weight: <span
+                  id="fit-weight-val">70 kg</span></label>
+              <input type="range" class="form-range" min="45" max="120" value="70" id="fit-weight"
+                oninput="document.getElementById('fit-weight-val').textContent = this.value + ' kg'; calculateFit();">
             </div>
 
             <script>
@@ -324,7 +379,7 @@
                 const height = parseInt(document.getElementById('fit-height').value);
                 const weight = parseInt(document.getElementById('fit-weight').value);
                 const resultSize = document.getElementById('fit-result-size');
-                
+
                 let size = 'M';
                 const score = (height - 150) + (weight - 45) * 1.5;
                 if (score < 50) size = 'XS';
@@ -332,7 +387,7 @@
                 else if (score < 120) size = 'M';
                 else if (score < 160) size = 'L';
                 else size = 'XL';
-                
+
                 resultSize.textContent = size + ' (Recommended)';
               }
             </script>
@@ -343,7 +398,8 @@
   </section>
 
   <!-- Section 2: Latest Athletic Journal (Blog post highlights) -->
-  <section class="section-padding bg-light" style="background-color: rgba(15,23,42,0.03) !important; border-top: 1px solid var(--border-color);">
+  <section class="section-padding bg-light"
+    style="background-color: rgba(15,23,42,0.03) !important; border-top: 1px solid var(--border-color);">
     <div class="container">
       <div class="d-flex justify-content-between align-items-end mb-5">
         <div>
@@ -358,12 +414,16 @@
         <div class="col-md-4">
           <div class="card h-100 border overflow-hidden" style="background-color: var(--surface);">
             <div style="height: 180px; overflow:hidden;">
-              <img src="assets/images/blog/blog1.jpg" alt="Swimmer training" class="w-100 h-100" style="object-fit:cover;">
+              <img src="assets/images/blog/blog1.jpg" alt="Swimmer training" class="w-100 h-100"
+                style="object-fit:cover;">
             </div>
             <div class="card-body p-4">
               <span class="text-secondary text-uppercase fw-bold" style="font-size:0.75rem;">Swim Training</span>
-              <h5 class="font-headings fw-bold text-uppercase mt-2"><a href="blog-details.html" class="text-dark">Breathing Techs for Endurance Swimmers</a></h5>
-              <a href="blog-details.html" class="text-decoration-underline text-xs text-uppercase font-headings fw-bold mt-3 d-inline-block">Read Post</a>
+              <h5 class="font-headings fw-bold text-uppercase mt-2"><a href="blog-details.html"
+                  class="text-dark">Breathing Techs for Endurance Swimmers</a></h5>
+              <a href="blog-details.html"
+                class="text-decoration-underline text-xs text-uppercase font-headings fw-bold mt-3 d-inline-block">Read
+                Post</a>
             </div>
           </div>
         </div>
@@ -372,12 +432,16 @@
         <div class="col-md-4">
           <div class="card h-100 border overflow-hidden" style="background-color: var(--surface);">
             <div style="height: 180px; overflow:hidden;">
-              <img src="assets/images/blog/blog2.jpg" alt="Runner stretching" class="w-100 h-100" style="object-fit:cover;">
+              <img src="assets/images/blog/blog2.jpg" alt="Runner stretching" class="w-100 h-100"
+                style="object-fit:cover;">
             </div>
             <div class="card-body p-4">
               <span class="text-secondary text-uppercase fw-bold" style="font-size:0.75rem;">Stretching</span>
-              <h5 class="font-headings fw-bold text-uppercase mt-2"><a href="blog-details.html" class="text-dark">Stretching Routines for Fast Muscle Recovery</a></h5>
-              <a href="blog-details.html" class="text-decoration-underline text-xs text-uppercase font-headings fw-bold mt-3 d-inline-block">Read Post</a>
+              <h5 class="font-headings fw-bold text-uppercase mt-2"><a href="blog-details.html"
+                  class="text-dark">Stretching Routines for Fast Muscle Recovery</a></h5>
+              <a href="blog-details.html"
+                class="text-decoration-underline text-xs text-uppercase font-headings fw-bold mt-3 d-inline-block">Read
+                Post</a>
             </div>
           </div>
         </div>
@@ -386,12 +450,16 @@
         <div class="col-md-4">
           <div class="card h-100 border overflow-hidden" style="background-color: var(--surface);">
             <div style="height: 180px; overflow:hidden;">
-              <img src="assets/images/blog/blog3.jpg" alt="Compression wear" class="w-100 h-100" style="object-fit:cover;">
+              <img src="assets/images/blog/blog3.jpg" alt="Compression wear" class="w-100 h-100"
+                style="object-fit:cover;">
             </div>
             <div class="card-body p-4">
               <span class="text-secondary text-uppercase fw-bold" style="font-size:0.75rem;">Compression</span>
-              <h5 class="font-headings fw-bold text-uppercase mt-2"><a href="blog-details.html" class="text-dark">Why Compression Tops Boost Cardio Outputs</a></h5>
-              <a href="blog-details.html" class="text-decoration-underline text-xs text-uppercase font-headings fw-bold mt-3 d-inline-block">Read Post</a>
+              <h5 class="font-headings fw-bold text-uppercase mt-2"><a href="blog-details.html"
+                  class="text-dark">Compression Tops Boost Cardio Outputs</a></h5>
+              <a href="blog-details.html"
+                class="text-decoration-underline text-xs text-uppercase font-headings fw-bold mt-3 d-inline-block">Read
+                Post</a>
             </div>
           </div>
         </div>
@@ -404,16 +472,19 @@
     <div class="container">
       <div class="row g-5">
         <div class="col-lg-4 col-md-6">
-          <a class="brand-logo-global mb-4" href="index.html"><i class="fas fa-bolt-lightning brand-logo-icon"></i>VELOCITY<span>SPORTS</span></a>
-          <p class="mb-4">Velocity Sports is a leading developer of premium, high-performance activewear, athletic sportswear, and swimwear templates designed for fitness lovers, athletic clubs, and professional sports teams worldwide.</p>
+          <a class="brand-logo-global mb-4" href="index.html"><i
+              class="fas fa-bolt-lightning brand-logo-icon"></i>VELOCITY<span>SPORTS</span></a>
+          <p class="mb-4">Velocity Sports is a leading developer of premium, high-performance activewear, athletic
+            sportswear, and swimwear templates designed for fitness lovers, athletic clubs, and professional sports
+            teams worldwide.</p>
           <div class="footer-social-links">
             <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="X (formerly Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
             <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
             <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
           </div>
         </div>
-        
+
         <div class="col-lg-2 col-md-3 col-6">
           <h5 class="text-white text-uppercase">Shop</h5>
           <ul class="list-unstyled">
@@ -424,7 +495,7 @@
             <li class="mb-2"><a href="team-order.html">Custom Team Wear</a></li>
           </ul>
         </div>
-        
+
         <div class="col-lg-2 col-md-3 col-6">
           <h5 class="text-white text-uppercase">Support</h5>
           <ul class="list-unstyled">
@@ -435,23 +506,27 @@
             <li class="mb-2"><a href="checkout.html">Secure Payment</a></li>
           </ul>
         </div>
-        
+
         <div class="col-lg-4 col-md-6">
           <h5 class="text-white text-uppercase">Newsletter</h5>
-          <p>Join the team! Subscribe to receive notifications on new activewear technology, seasonal sales, and member rewards.</p>
+          <p>Join the team! Subscribe to receive notifications on new activewear technology, seasonal sales, and member
+            rewards.</p>
           <form class="newsletter-wrapper mt-3">
             <input type="email" placeholder="Your Email Address" class="newsletter-input" required>
-            <button type="submit" class="newsletter-btn" aria-label="Subscribe"><i class="fas fa-paper-plane"></i></button>
+            <button type="submit" class="newsletter-btn" aria-label="Subscribe"><i
+                class="fas fa-paper-plane"></i></button>
           </form>
         </div>
       </div>
-      
+
       <div class="row footer-bottom text-center">
         <div class="col-md-6 text-md-start mb-3 mb-md-0">
           <p class="m-0">&copy; 2026 Velocity Sports. All Rights Reserved.</p>
         </div>
         <div class="col-md-6 text-md-end">
-          <span class="text-white-50 text-sm me-3"><i class="fab fa-cc-visa fa-lg me-1"></i> <i class="fab fa-cc-mastercard fa-lg me-1"></i> <i class="fab fa-cc-paypal fa-lg me-1"></i> <i class="fab fa-cc-apple-pay fa-lg"></i></span>
+          <span class="text-white-50 text-sm me-3"><i class="fab fa-cc-visa fa-lg me-1"></i> <i
+              class="fab fa-cc-mastercard fa-lg me-1"></i> <i class="fab fa-cc-paypal fa-lg me-1"></i> <i
+              class="fab fa-cc-apple-pay fa-lg"></i></span>
         </div>
       </div>
     </div>
@@ -470,4 +545,5 @@
   <script src="assets/js/animations.js"></script>
 
 </body>
+
 </html>

@@ -45,6 +45,24 @@
   border-bottom: 1px solid var(--border-color);
 }
 
+[data-bs-theme="dark"] .btn-sport-primary,
+.dark-mode .btn-sport-primary {
+  background-color: var(--secondary) !important;
+  border-color: var(--secondary) !important;
+  color: #0F172A !important;
+  font-weight: 700 !important;
+}
+
+[data-bs-theme="dark"] .btn-sport-primary:hover,
+[data-bs-theme="dark"] .btn-sport-primary:focus,
+.dark-mode .btn-sport-primary:hover,
+.dark-mode .btn-sport-primary:focus {
+  background-color: #0284C7 !important;
+  border-color: #0284C7 !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 4px 14px rgba(56, 189, 248, 0.4) !important;
+}
+
 [data-bs-theme="dark"] .btn-sport-secondary,
 .dark-mode .btn-sport-secondary {
   color: var(--text-primary);
@@ -213,3 +231,157 @@
   border-bottom: 1px solid var(--border-color);
   padding: 60px 0;
 }
+
+/* Stat Counter Panel Dark Mode Styling */
+[data-bs-theme="dark"] .stat-counter-panel,
+.dark-mode .stat-counter-panel {
+  background: rgba(15, 23, 42, 0.75) !important;
+  border: 1px solid var(--border-color) !important;
+  box-shadow: var(--glass-shadow) !important;
+}
+
+[data-bs-theme="dark"] .stat-counter-num,
+.dark-mode .stat-counter-num {
+  color: #FFFFFF !important;
+}
+
+[data-bs-theme="dark"] .stat-counter-lbl,
+.dark-mode .stat-counter-lbl {
+  color: #CBD5E1 !important;
+}
+
+/* Stat Counter / Hero Buttons Dark Mode Overrides */
+[data-bs-theme="dark"] .hero-buttons .btn-sport-primary,
+.dark-mode .hero-buttons .btn-sport-primary {
+  background-color: var(--secondary) !important;
+  border-color: var(--secondary) !important;
+  color: #020617 !important;
+  font-weight: 700 !important;
+}
+[data-bs-theme="dark"] .hero-buttons .btn-sport-primary:hover,
+.dark-mode .hero-buttons .btn-sport-primary:hover {
+  background-color: #0284c7 !important;
+  border-color: #0284c7 !important;
+  color: #ffffff !important;
+}
+
+[data-bs-theme="dark"] .hero-buttons .btn-sport-secondary,
+.dark-mode .hero-buttons .btn-sport-secondary {
+  background-color: transparent !important;
+  border-color: var(--text-primary) !important;
+  color: var(--text-primary) !important;
+}
+[data-bs-theme="dark"] .hero-buttons .btn-sport-secondary:hover,
+.dark-mode .hero-buttons .btn-sport-secondary:hover {
+  background-color: var(--text-primary) !important;
+  color: var(--background) !important;
+}
+
+[data-bs-theme="dark"] .hero-buttons .btn-sport-highlight,
+.dark-mode .hero-buttons .btn-sport-highlight {
+  background-color: var(--highlight) !important;
+  border-color: var(--highlight) !important;
+  color: #020617 !important;
+  font-weight: 700 !important;
+}
+[data-bs-theme="dark"] .hero-buttons .btn-sport-highlight:hover,
+.dark-mode .hero-buttons .btn-sport-highlight:hover {
+  background-color: #ea580c !important;
+  border-color: #ea580c !important;
+  color: #ffffff !important;
+}
+
+/* Global utility class override for links styled as text-dark in dark mode */
+[data-bs-theme="dark"] a.text-dark,
+.dark-mode a.text-dark {
+  color: var(--text-primary) !important;
+}
+[data-bs-theme="dark"] a.text-dark:hover,
+.dark-mode a.text-dark:hover {
+  color: var(--secondary) !important;
+}
+
+/* Brands Page - Authenticity Card (Dark Mode Overrides) */
+[data-bs-theme="dark"] .authenticity-shield-card,
+.dark-mode .authenticity-shield-card {
+  background-color: var(--surface) !important;
+  border: 1px solid var(--border-color) !important;
+  box-shadow: var(--glass-shadow) !important;
+}
+[data-bs-theme="dark"] .authenticity-shield-card h5,
+[data-bs-theme="dark"] .authenticity-shield-card .h4,
+[data-bs-theme="dark"] .authenticity-shield-card span.fw-bold,
+.dark-mode .authenticity-shield-card h5,
+.dark-mode .authenticity-shield-card .h4,
+.dark-mode .authenticity-shield-card span.fw-bold {
+  color: var(--text-primary) !important;
+}
+[data-bs-theme="dark"] .authenticity-shield-card p,
+[data-bs-theme="dark"] .authenticity-shield-card .text-secondary,
+.dark-mode .authenticity-shield-card p,
+.dark-mode .authenticity-shield-card .text-secondary {
+  color: var(--text-secondary) !important;
+}
+
+/* Brands Page - Filter Button Hover Tab Box (Dark Mode Overrides) */
+[data-bs-theme="dark"] .brand-filter-btn:hover,
+.dark-mode .brand-filter-btn:hover {
+  background-color: var(--secondary) !important;
+  border-color: var(--secondary) !important;
+  color: #020617 !important;
+  box-shadow: 0 4px 12px rgba(56, 189, 248, 0.3) !important;
+}
+
+/* Brands Page - Promo Card Glass Panel text color in Dark Mode Overrides */
+[data-bs-theme="dark"] .brand-promo-section .glass-panel h4,
+.dark-mode .brand-promo-section .glass-panel h4 {
+  color: #ffffff !important;
+}
+[data-bs-theme="dark"] .brand-promo-section .glass-panel p,
+.dark-mode .brand-promo-section .glass-panel p {
+  color: rgba(255, 255, 255, 0.75) !important;
+}
+
+/* Team Wear Page - Need Help Card (Dark Mode Overrides) */
+[data-bs-theme="dark"] .need-help-card,
+.dark-mode .need-help-card {
+  background-color: var(--surface) !important;
+  border-color: var(--border-color) !important;
+}
+[data-bs-theme="dark"] .need-help-card h5,
+.dark-mode .need-help-card h5 {
+  color: var(--text-primary) !important;
+}
+[data-bs-theme="dark"] .need-help-card p,
+.dark-mode .need-help-card p {
+  color: var(--text-secondary) !important;
+}
+[data-bs-theme="dark"] .need-help-card a,
+.dark-mode .need-help-card a {
+  color: var(--secondary) !important;
+}
+
+/* Form Input Group Icons styling in Dark Mode Overrides */
+[data-bs-theme="dark"] .input-group-text,
+.dark-mode .input-group-text {
+  background-color: var(--border-color) !important;
+  border-color: var(--border-color) !important;
+  color: var(--text-primary) !important;
+}
+
+/* Home 2 Page - Loyalty Rewards Glass Panel text color in Dark Mode Overrides */
+[data-bs-theme="dark"] .loyalty-rewards-section .glass-panel h4,
+.dark-mode .loyalty-rewards-section .glass-panel h4 {
+  color: #ffffff !important;
+}
+[data-bs-theme="dark"] .loyalty-rewards-section .glass-panel p,
+.dark-mode .loyalty-rewards-section .glass-panel p {
+  color: rgba(255, 255, 255, 0.75) !important;
+}
+
+
+
+
+
+
+
