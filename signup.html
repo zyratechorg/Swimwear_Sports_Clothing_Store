@@ -24,29 +24,31 @@
   <script src="assets/js/theme-toggle.js"></script>
 </head>
 
-<body class="d-flex flex-column min-vh-100">
+<body class="d-flex flex-column min-vh-100 position-relative">
 
-  <!-- Float Toolbar for Theme and RTL -->
-  <div class="position-absolute top-0 end-0 p-3 d-flex gap-2" style="z-index: 1050;">
+  <!-- Top Controls (Theme & RTL Toggles) -->
+  <div class="auth-top-controls position-absolute top-0 end-0 p-3 p-md-4 d-flex gap-2" style="z-index: 1050;">
     <button class="nav-icon-btn theme-toggle-btn" aria-label="Toggle theme" style="border: 1px solid var(--border-color); border-radius: 50%; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; background-color: var(--surface);">
       <i class="fas fa-moon"></i>
     </button>
     <button class="nav-icon-btn rtl-toggle-btn" aria-label="Toggle RTL layout" style="border: 1px solid var(--border-color); border-radius: 50%; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; background-color: var(--surface); font-size: 0.8rem; font-weight: 700;">RTL</button>
   </div>
 
-  <!-- Header Brandname -->
-  <header class="py-4 text-center">
-    <a class="brand-logo-global" href="index.html"><i
-        class="fas fa-bolt-lightning brand-logo-icon"></i>VELOCITY<span>SPORTS</span></a>
-  </header>
-
   <!-- Signup Form Section -->
-  <main class="flex-grow-1 d-flex align-items-center justify-content-center py-4">
+  <main class="auth-main-wrapper flex-grow-1 d-flex align-items-center justify-content-center py-5 mt-4 mt-sm-0">
     <div class="container">
       <div class="row justify-content-center">
 
         <!-- Registration Form -->
         <div class="col-lg-5 col-md-7">
+
+          <!-- Brand Logo Centered Above Card -->
+          <div class="text-center mb-4 pb-1">
+            <a class="brand-logo-global" href="index.html" style="font-size: 1.65rem;">
+              <i class="fas fa-bolt-lightning brand-logo-icon"></i>VELOCITY<span>SPORTS</span>
+            </a>
+          </div>
+
           <div class="card p-4 p-md-5 border shadow-sm" style="background-color: var(--surface);">
             <div class="text-center mb-4">
               <h2 class="font-headings fw-bold text-uppercase m-0">Create Account</h2>
@@ -166,6 +168,11 @@
   <!-- Custom Scripts -->
   <script src="assets/js/main.js"></script>
   <script src="assets/js/animations.js"></script>
+
+  <!-- Back to Top Button -->
+  <button id="backToTop" class="back-to-top-btn" aria-label="Back to Top" title="Back to Top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
 
 </body>
 

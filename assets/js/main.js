@@ -13,6 +13,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initTeamOrderLogic();
   initPasswordToggle();
   initRtlToggle();
+  initBackToTop();
 });
 
 /* ==========================================================================
@@ -798,3 +799,43 @@ function initRtlToggle() {
     updateRtlState(!currentRtl);
   });
 }
+
+/* ==========================================================================
+   13. BACK TO TOP BUTTON LOGIC
+   ========================================================================== */
+function initBackToTop() {
+  let backToTopBtn = document.getElementById('backToTop');
+
+  // Fallback: create button dynamically if not present in static HTML
+  if (!backToTopBtn) {
+    backToTopBtn = document.createElement('button');
+    backToTopBtn.id = 'backToTop';
+    backToTopBtn.className = 'back-to-top-btn';
+    backToTopBtn.setAttribute('aria-label', 'Back to Top');
+    backToTopBtn.setAttribute('title', 'Back to Top');
+    backToTopBtn.innerHTML = '<i class="fas fa-arrow-up"></i>';
+    document.body.appendChild(backToTopBtn);
+  }
+
+  // Scroll listener to toggle button visibility
+  const toggleBackToTop = () => {
+    if (window.scrollY > 300) {
+      backToTopBtn.classList.add('show');
+    } else {
+      backToTopBtn.classList.remove('show');
+    }
+  };
+
+  window.addEventListener('scroll', toggleBackToTop, { passive: true });
+  toggleBackToTop();
+
+  // Smooth scroll back to top on click
+  backToTopBtn.addEventListener('click', (e) => {
+    e.preventDefault();
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
+  });
+}
+
